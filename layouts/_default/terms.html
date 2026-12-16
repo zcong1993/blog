@@ -1,0 +1,18 @@
+{{ define "main" }}
+<div class="swiss-shell">
+  <header class="swiss-list-header">
+    <div class="swiss-eyebrow">TAXONOMY // TAGS</div>
+    <h1 class="swiss-list-title">Topics</h1>
+    <div class="swiss-list-meta">{{ len .Data.Terms }} TAGS</div>
+  </header>
+
+  <div class="swiss-terms-grid">
+    {{- range .Data.Terms.ByCount }}
+    <a class="swiss-term-cell" href="{{ .Page.RelPermalink }}">
+      <span class="swiss-term-name">{{ .Page.Title }}</span>
+      <span class="swiss-term-count">{{ printf "%02d" .Count }}</span>
+    </a>
+    {{- end }}
+  </div>
+</div>
+{{ end }}

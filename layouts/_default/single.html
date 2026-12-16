@@ -1,0 +1,116 @@
+{{ define "main" }}
+{{- $isPost := eq .Section "post" -}}
+{{- $hasToc := and $isPost (findRE "<li" .TableOfContents 1) -}}
+<div class="swiss-article-layout{{ if not $isPost }} is-page{{ end }}">
+  {{- if $isPost }}
+  <aside class="swiss-rail" aria-label="文章信息与目录">
+    <div class="swiss-rail-sticky">
+      <a class="swiss-back-link" href="{{ "post/" | relURL }}">← ALL POSTS</a>
+
+      <dl class="swiss-meta-grid">
+        <div class="swiss-meta-row">
+          <dt>DATE</dt>
+          <dd><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time></dd>
+        </div>
+        <div class="swiss-meta-row">
+          <dt>READ</dt>
+          <dd>{{ .ReadingTime }} MIN</dd>
+        </div>
+        <div class="swiss-meta-row">
+          <dt>WORDS</dt>
+          <dd>{{ .WordCount }}</dd>
+        </div>
+        {{- with .Params.tags }}
+        <div class="swiss-meta-row is-tags">
+          <dt>TAGS</dt>
+          <dd class="swiss-rail-tags">
+            {{- range . }}
+            <a class="swiss-tag" href="{{ (printf "tags/%s/" (. | urlize)) | relURL }}">{{ . }}</a>
+            {{- end }}
+          </dd>
+        </div>
+        {{- end }}
+      </dl>
+
+      {{- if $hasToc }}
+      <div class="swiss-rail-toc">
+        <div class="swiss-eyebrow">ON THIS PAGE</div>
+        <nav class="toc-nav">{{ .TableOfContents }}</nav>
+      </div>
+      {{- end }}
+
+      <div class="swiss-rail-pager">
+        {{- with .NextInSection }}
+        <a href="{{ .RelPermalink }}" title="{{ .Title }}">
+          <span>NEWER ↑</span>
+          <strong>{{ .Title }}</strong>
+        </a>
+        {{- end }}
+        {{- with .PrevInSection }}
+        <a href="{{ .RelPermalink }}" title="{{ .Title }}">
+          <span>OLDER ↓</span>
+          <strong>{{ .Title }}</strong>
+        </a>
+        {{- end }}
+      </div>
+    </div>
+  </aside>
+  {{- end }}
+
+  <article class="swiss-article">
+    <header class="swiss-article-header">
+      {{- if $isPost }}
+      <div class="swiss-mobile-meta">
+        <span>{{ .Date.Format "2006-01-02" }}</span>
+        <span>·</span>
+        <span>{{ .ReadingTime }} MIN</span>
+        <span>·</span>
+        <span>{{ .WordCount }} 字</span>
+      </div>
+      {{- end }}
+      <h1 class="swiss-article-title">{{ .Title }}</h1>
+      {{- with .Params.description }}
+      <p class="swiss-article-lead">{{ . }}</p>
+      {{- end }}
+      {{- if and $isPost .Params.tags }}
+      <div class="swiss-mobile-tags">
+        {{- range .Params.tags }}
+        <a class="swiss-tag" href="{{ (printf "tags/%s/" (. | urlize)) | relURL }}">{{ . }}</a>
+        {{- end }}
+      </div>
+      {{- end }}
+    </header>
+
+    {{- if $hasToc }}
+    <details class="swiss-toc-mobile">
+      <summary>ON THIS PAGE · 目录</summary>
+      <div class="toc-nav">{{ .TableOfContents }}</div>
+    </details>
+    {{- end }}
+
+    <div class="prose">
+      {{ .Content }}
+    </div>
+
+    {{- if $isPost }}
+    <nav class="swiss-bottom-pager" aria-label="上下篇">
+      {{- with .NextInSection }}
+      <a class="swiss-pager-card" href="{{ .RelPermalink }}">
+        <span class="swiss-eyebrow">← NEWER</span>
+        <span class="swiss-pager-title">{{ .Title }}</span>
+      </a>
+      {{- else }}
+      <div></div>
+      {{- end }}
+      {{- with .PrevInSection }}
+      <a class="swiss-pager-card is-next" href="{{ .RelPermalink }}">
+        <span class="swiss-eyebrow">OLDER →</span>
+        <span class="swiss-pager-title">{{ .Title }}</span>
+      </a>
+      {{- end }}
+    </nav>
+    {{ partial "comments.html" . }}
+    {{- end }}
+  </article>
+</div>
+{{ end }}

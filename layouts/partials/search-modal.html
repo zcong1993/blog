@@ -1,0 +1,17 @@
+<dialog id="search-dialog" class="ui-dialog search-dialog" aria-label="站内文章搜索">
+  <div class="search-panel">
+    <div class="search-input-row">
+      <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <circle cx="11" cy="11" r="8"></circle>
+        <path d="m21 21-4.3-4.3"></path>
+      </svg>
+      <input id="search-input" type="search" placeholder="搜索文章标题、摘要或标签…" autocomplete="off" spellcheck="false">
+      <kbd class="search-esc">ESC</kbd>
+    </div>
+    <div id="search-results" class="search-results" role="listbox" aria-label="搜索结果"></div>
+    <div class="search-footer">
+      <span><kbd>↑</kbd><kbd>↓</kbd> 选择 · <kbd>↵</kbd> 打开</span>
+      <span id="search-count"></span>
+    </div>
+  </div>
+</dialog>

@@ -1,0 +1,16 @@
+{{- $src := .Get "src" -}}
+{{- if and (not (strings.HasPrefix $src "http://")) (not (strings.HasPrefix $src "https://")) (not (strings.HasPrefix $src "data:")) -}}
+  {{- if strings.HasPrefix $src "/" -}}
+    {{- $src = strings.TrimPrefix "/" $src | relURL -}}
+  {{- else -}}
+    {{- with .Page.Resources.GetMatch $src -}}
+      {{- $src = .RelPermalink -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+<figure class="prose-figure{{ with .Get "position" }} align-{{ . }}{{ end }}">
+  <img src="{{ $src | safeURL }}" alt="{{ .Get "alt" | default (.Get "caption") }}" loading="lazy" decoding="async" data-lightbox>
+  {{- with .Get "caption" }}
+  <figcaption>{{ . }}</figcaption>
+  {{- end }}
+</figure>

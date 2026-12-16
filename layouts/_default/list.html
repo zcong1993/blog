@@ -1,0 +1,51 @@
+{{ define "main" }}
+{{- $pages := .Pages.ByDate.Reverse -}}
+{{- $groups := $pages.GroupByDate "2006" -}}
+<div class="swiss-shell">
+  <header class="swiss-list-header">
+    <div class="swiss-eyebrow">{{ if eq .Kind "term" }}TAG // FILTER{{ else }}ARCHIVE // INDEX{{ end }}</div>
+    <h1 class="swiss-list-title">{{ if eq .Kind "term" }}{{ .Title }}{{ else }}All Articles{{ end }}</h1>
+    <div class="swiss-list-meta">{{ len $pages }} ENTRIES</div>
+  </header>
+
+  {{- if gt (len $groups) 1 }}
+  <nav class="swiss-year-jump" aria-label="年份快速跳转">
+    <span class="swiss-year-jump-label">YEARS</span>
+    {{- range $groups }}
+    <a class="swiss-year-pill" href="#y-{{ .Key }}">{{ .Key }}<span>{{ len .Pages }}</span></a>
+    {{- end }}
+  </nav>
+  {{- end }}
+
+  {{- range $groups }}
+  <section class="swiss-year-section" id="y-{{ .Key }}">
+    <div class="swiss-year-label">
+      <span>{{ .Key }}</span>
+      <span class="swiss-year-count">{{ len .Pages }} POSTS</span>
+    </div>
+    <div class="spec-table">
+      {{- range .Pages }}
+      <div class="spec-row">
+        <time class="spec-date" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time>
+        <a class="spec-main" href="{{ .RelPermalink }}">
+          <div class="spec-title-line">
+            <span class="spec-title">{{ .Title }}</span>
+            <span class="spec-arrow" aria-hidden="true">↗</span>
+          </div>
+          {{- with .Params.description }}
+          <p class="spec-desc">{{ . }}</p>
+          {{- end }}
+        </a>
+        <div class="spec-tags">
+          {{- range first 2 (.Params.tags | default slice) }}
+          <a class="swiss-tag" href="{{ (printf "tags/%s/" (. | urlize)) | relURL }}">{{ . }}</a>
+          {{- end }}
+        </div>
+        <span class="spec-read">{{ .ReadingTime }}M</span>
+      </div>
+      {{- end }}
+    </div>
+  </section>
+  {{- end }}
+</div>
+{{ end }}

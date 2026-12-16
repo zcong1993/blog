@@ -1,0 +1,93 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{{- $pageTitle := site.Title -}}
+{{- if not .IsHome -}}
+  {{- $pageTitle = printf "%s · %s" .Title site.Title -}}
+{{- end -}}
+<title>{{ $pageTitle }}</title>
+{{- $desc := site.Params.description -}}
+{{- if .IsPage -}}
+  {{- $desc = .Params.description | default (.Summary | plainify | truncate 140) | default site.Params.description -}}
+{{- else if .IsNode -}}
+  {{- $desc = .Description | default site.Params.description -}}
+{{- end -}}
+<meta name="description" content="{{ $desc }}">
+<link rel="canonical" href="{{ .Permalink }}">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23111318'/%3E%3Crect x='7' y='7' width='8' height='8' fill='%230D7A6F'/%3E%3C/svg%3E">
+{{ with .OutputFormats.Get "RSS" -}}
+<link rel="alternate" type="{{ .MediaType.Type }}" href="{{ .RelPermalink }}" title="{{ site.Title }}">
+{{ end -}}
+
+{{- $ogImage := site.Params.avatar | absURL -}}
+{{- if .IsPage -}}
+  {{- with .Params.cover -}}
+    {{- with $.Resources.GetMatch . -}}
+      {{- $ogImage = .Permalink -}}
+    {{- else -}}
+      {{- $ogImage = strings.TrimPrefix "/" . | absURL -}}
+    {{- end -}}
+  {{- else -}}
+    {{- with .Resources.GetMatch "feature*" -}}
+      {{- $ogImage = .Permalink -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+<meta property="og:type" content="{{ if and .IsPage (eq .Section "post") }}article{{ else }}website{{ end }}">
+<meta property="og:title" content="{{ $pageTitle }}">
+<meta property="og:description" content="{{ $desc }}">
+<meta property="og:url" content="{{ .Permalink }}">
+<meta property="og:site_name" content="{{ site.Title }}">
+<meta property="og:image" content="{{ $ogImage }}">
+<meta name="twitter:card" content="summary_large_image">
+{{- with site.Params.twitter }}
+<meta name="twitter:creator" content="@{{ . }}">
+{{- end }}
+<meta name="twitter:title" content="{{ $pageTitle }}">
+<meta name="twitter:description" content="{{ $desc }}">
+<meta name="twitter:image" content="{{ $ogImage }}">
+
+{{- if and .IsPage (eq .Section "post") -}}
+  {{- $ld := dict
+    "@context" "https://schema.org"
+    "@type" "BlogPosting"
+    "headline" .Title
+    "description" $desc
+    "datePublished" (.Date.Format "2006-01-02T15:04:05Z07:00")
+    "dateModified" (.Lastmod.Format "2006-01-02T15:04:05Z07:00")
+    "url" .Permalink
+    "image" $ogImage
+    "author" (dict "@type" "Person" "name" site.Params.author "url" site.Home.Permalink)
+    "publisher" (dict "@type" "Person" "name" site.Params.author)
+  -}}
+<script type="application/ld+json">{{ $ld | jsonify | safeJS }}</script>
+{{- end -}}
+
+<script>
+(function(){
+  try {
+    var saved = localStorage.getItem('cong-blog-theme');
+    var theme = saved === 'dark' || saved === 'light'
+      ? saved
+      : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    document.documentElement.dataset.theme = theme;
+  } catch (e) {
+    document.documentElement.dataset.theme = 'light';
+  }
+})();
+</script>
+
+{{- $css := resources.Get "css/main.css" | resources.Minify | resources.Fingerprint -}}
+<link rel="stylesheet" href="{{ $css.RelPermalink }}">
+
+{{- if hugo.IsProduction -}}
+  {{- with site.Params.umami -}}
+    {{- if .enable }}
+<script async src="{{ .script }}" data-website-id="{{ .websiteId }}"></script>
+    {{- end -}}
+  {{- end -}}
+  {{- with site.Params.vercelAnalytics -}}
+    {{- if .enable }}
+<script defer src="/_vercel/insights/script.js"></script>
+    {{- end -}}
+  {{- end -}}
+{{- end -}}

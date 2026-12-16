@@ -1,0 +1,12 @@
+# Books & About already declare menu = "main" in their frontmatter (weights 40 & 50).
+[[main]]
+  identifier = "posts"
+  name = "INDEX"
+  pageRef = "/post"
+  weight = 10
+
+[[main]]
+  identifier = "tags"
+  name = "TAGS"
+  pageRef = "/tags"
+  weight = 20
