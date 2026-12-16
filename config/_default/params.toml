@@ -1,85 +1,25 @@
-# -- Theme Options --
-# These options control how the theme functions and allow you to
-# customise the display of your website.
-#
-# Refer to the theme docs for more details about each of these parameters.
-# https://jpanther.github.io/congo/docs/configuration/#theme-parameters
+description = "一个写东西的地方."
+bio = "因果有律, 世间无常."
+intro = "因果有律, 世间无常. 专注 Golang、分布式系统、gRPC、Kubernetes、Dapr 与 AI 工程实践。"
+author = "Cong"
+avatar = "1006164.jpg"
+github = "https://github.com/zcong1993"
+mastodon = "https://m.cmx.im/@zcong1993"
+twitter = "CongZhangDev"
 
-colorScheme = "congo"
-defaultAppearance = "light" # valid options: light or dark
-autoSwitchAppearance = true
-
-enableSearch = true
-enableCodeCopy = true
-
-keywords = []
-
-# robots = ""
-
-[header]
-  layout = "basic" # valid options: basic, hamburger, hybrid, custom
-  # logo = "img/logo.jpg"
-  showTitle = true
-
-[footer]
-  showCopyright = true
-  showThemeAttribution = true
-  showAppearanceSwitcher = true
-  showScrollToTop = true
-
-[homepage]
-  layout = "profile" # valid options: page, profile, custom
-  showRecent = true
-  recentLimit = 4
-
-[article]
-  showDate = true
-  showDateUpdated = true
-  showAuthor = true
-  showBreadcrumbs = false
-  showDraftLabel = true
-  showEdit = false
-  # editURL = "https://github.com/username/repo/"
-  editAppendPath = true
-  showHeadingAnchors = true
-  showPagination = true
-  invertPagination = true
-  showReadingTime = true
-  showTableOfContents = true
-  showTaxonomies = true
-  showWordCount = false
-  showComments = true
-  # sharingLinks = ["facebook", "twitter", "mastodon", "pinterest", "reddit", "linkedin", "email"]
-
-[list]
-  showBreadcrumbs = false
-  showSummary = false
-  showTableOfContents = false
-  showTaxonomies = false
-  groupByYear = true
-  paginationWidth = 1
-
-[sitemap]
-  excludedKinds = ["taxonomy", "term"]
-
-[taxonomy]
-  showTermCount = true
-
-[fathomAnalytics]
-  # site = "ABC12345"
-  # domain = "llama.yoursite.com"
-
-[verification]
-  # google = ""
-  # bing = ""
-  # pinterest = ""
-  # yandex = ""
+[umami]
+  enable = true
+  script = "https://umami.cong.moe/script.js"
+  websiteId = "b895495e-7999-45a3-b9a9-eaa60aa4a5dc"
 
 [giscus]
-enable = true
-
-[custom]
-js = []
+  enable = true
+  repo = "zcong1993/blog"
+  repoId = "MDEwOlJlcG9zaXRvcnkxMzk0MjQ3MTk="
+  category = "Announcements"
+  categoryId = "DIC_kwDOCE9zz84CAYDY"
+  mapping = "pathname"
+  lang = "zh-CN"
 
 [vercelAnalytics]
-enable = false
+  enable = false

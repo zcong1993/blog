@@ -1,13 +1,13 @@
-# -- Markup --
-# These settings are required for the theme to function.
-
 [goldmark]
-[goldmark.renderer]
-  unsafe = true
+  [goldmark.renderer]
+    unsafe = true
 
 [highlight]
   noClasses = false
+  codeFences = true
+  tabWidth = 2
 
 [tableOfContents]
   startLevel = 2
   endLevel = 4
+  ordered = false

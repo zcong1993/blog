@@ -1,0 +1,27 @@
+{{- $rawLang := .Type -}}
+{{- $displayLang := $rawLang | default "text" -}}
+{{- $lexerMap := dict "marked" "markdown" "markup" "html" "cnf" "ini" "conf" "ini" "txt" "text" "Caddyfile" "caddyfile" -}}
+{{- $lexer := index $lexerMap $displayLang | default $displayLang -}}
+{{- $code := replace .Inner "\r\n" "\n" -}}
+{{- $code = replace $code "\r" "\n" -}}
+{{- $trimmed := strings.TrimSuffix "\n" $code -}}
+{{- $lines := cond (eq $trimmed "") 1 (len (split $trimmed "\n")) -}}
+{{- $isLong := gt $lines 36 -}}
+{{- $isShort := le $lines 3 -}}
+{{- $hl := transform.Highlight $code $lexer .Options -}}
+{{- $hl = replace $hl "<span class=\"err\">\n</span>" "\n" -}}
+{{- $hl = replace $hl "<span class=\"err\"></span>" "" -}}
+<div class="code-block{{ if $isLong }} is-long{{ end }}{{ if $isShort }} is-short{{ end }}" data-lang="{{ lower $displayLang }}" data-lines="{{ $lines }}">
+  <div class="code-block-header">
+    <div class="code-block-meta">
+      <span class="code-block-lang">{{ lower $displayLang }}</span>
+    </div>
+    <button type="button" class="code-copy-btn" aria-label="复制代码">复制</button>
+  </div>
+  <div class="code-block-body">{{ $hl | safeHTML }}</div>
+  {{- if $isLong }}
+  <div class="code-expand-bar">
+    <button type="button" class="code-expand-btn" data-lines="{{ $lines }}" aria-expanded="false">展开全部 {{ $lines }} 行 ↓</button>
+  </div>
+  {{- end }}
+</div>

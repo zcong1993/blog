@@ -1,0 +1,16 @@
+{{- $src := .Destination -}}
+{{- if and (not (strings.HasPrefix $src "http://")) (not (strings.HasPrefix $src "https://")) (not (strings.HasPrefix $src "data:")) -}}
+  {{- if strings.HasPrefix $src "/" -}}
+    {{- $src = strings.TrimPrefix "/" $src | relURL -}}
+  {{- else -}}
+    {{- with $.Page.Resources.GetMatch $src -}}
+      {{- $src = .RelPermalink -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+<figure class="prose-figure">
+  <img src="{{ $src | safeURL }}" alt="{{ .Text }}" loading="lazy" decoding="async" data-lightbox>
+  {{- with .Title }}
+  <figcaption>{{ . }}</figcaption>
+  {{- end }}
+</figure>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="{{ site.LanguageCode }}" data-search-index="{{ "index.json" | relURL }}">
+<head>
+  {{ partial "head.html" . }}
+</head>
+<body class="swiss-body">
+  {{- if and .IsPage (eq .Section "post") -}}
+  <div class="read-progress" aria-hidden="true"></div>
+  {{- end -}}
+
+  <header class="swiss-header">
+    <div class="swiss-header-inner">
+      <a class="swiss-brand" href="{{ site.Home.RelPermalink }}">
+        <span class="swiss-brand-mark" aria-hidden="true"></span>
+        <span>CONG // BLOG</span>
+      </a>
+      <nav class="swiss-nav" aria-label="主导航">
+        {{- range site.Menus.main }}
+        <a href="{{ .URL }}" class="swiss-nav-link{{ if or ($.IsMenuCurrent "main" .) ($.HasMenuCurrent "main" .) }} is-current{{ end }}">{{ .Name }}</a>
+        {{- end }}
+      </nav>
+      <div class="swiss-actions">
+        <button type="button" class="swiss-search-btn" data-search-open aria-label="搜索文章">
+          {{ partial "icon.html" "search" }}
+          <span>SEARCH</span>
+          <kbd>⌘K</kbd>
+        </button>
+        <button type="button" class="icon-btn swiss-theme-btn" data-theme-toggle aria-label="切换浅色/深色模式">
+          {{ partial "icon.html" "theme" }}
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="swiss-main">
+    {{ block "main" . }}{{ end }}
+  </main>
+
+  <footer class="swiss-footer">
+    <div class="swiss-footer-inner">
+      <div class="swiss-footer-meta">
+        <span>CONG // {{ now.Year }}</span>
+        <span>{{ site.Params.bio }}</span>
+      </div>
+      <div class="swiss-footer-links">
+        <a href="{{ site.Params.github }}" target="_blank" rel="noopener noreferrer">GITHUB</a>
+        <a href="{{ "index.xml" | relURL }}">RSS</a>
+        <a href="{{ "index.json" | relURL }}">JSON</a>
+      </div>
+    </div>
+  </footer>
+
+  {{ partial "search-modal.html" . }}
+  {{ partial "lightbox.html" . }}
+  {{- $js := resources.Get "js/main.js" | resources.Minify | resources.Fingerprint -}}
+  <script defer src="{{ $js.RelPermalink }}"></script>
+</body>
+</html>

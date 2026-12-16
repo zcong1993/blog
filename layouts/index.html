@@ -1,0 +1,97 @@
+{{ define "main" }}
+{{- $posts := where site.RegularPages "Section" "post" -}}
+{{- $sorted := $posts.ByDate.Reverse -}}
+<div class="swiss-shell">
+  <section class="swiss-hero" aria-label="站点概览">
+    <div class="swiss-hero-left">
+      <div class="swiss-eyebrow">PERSONAL ENGINEERING LOG</div>
+      <h1 class="swiss-hero-title">{{ site.Params.description }}</h1>
+      <p class="swiss-hero-bio">{{ site.Params.intro }}</p>
+      <div class="swiss-hero-author">
+        <img src="{{ site.Params.avatar | relURL }}" alt="{{ site.Params.author }}" width="28" height="28">
+        <span>{{ site.Params.author }}</span>
+        <span class="swiss-sep">/</span>
+        <a href="{{ "about/" | relURL }}">About →</a>
+        <span class="swiss-sep">/</span>
+        <a href="{{ "books/" | relURL }}">Books →</a>
+      </div>
+    </div>
+
+    <aside class="swiss-telemetry" aria-label="站点统计">
+      <div class="telemetry-row">
+        <span class="telemetry-key">ARTICLES</span>
+        <span class="telemetry-val">{{ len $sorted }}</span>
+      </div>
+      <div class="telemetry-row">
+        <span class="telemetry-key">TOPICS</span>
+        <span class="telemetry-val">{{ len site.Taxonomies.tags }}</span>
+      </div>
+      <div class="telemetry-row">
+        <span class="telemetry-key">LATEST</span>
+        {{- with index $sorted 0 }}
+        <span class="telemetry-val">{{ .Date.Format "2006-01-02" }}</span>
+        {{- end }}
+      </div>
+      <div class="telemetry-row">
+        <span class="telemetry-key">FEED</span>
+        <span class="telemetry-val"><a href="{{ "index.xml" | relURL }}">RSS.XML</a></span>
+      </div>
+      <div class="telemetry-row">
+        <span class="telemetry-key">SOURCE</span>
+        <span class="telemetry-val"><a href="{{ site.Params.github }}" target="_blank" rel="noopener noreferrer">GITHUB ↗</a></span>
+      </div>
+    </aside>
+  </section>
+
+  <section class="swiss-index" aria-label="最新文章索引">
+    <div class="swiss-index-bar">
+      <span class="swiss-eyebrow">RECENT ARTICLES</span>
+      <a class="swiss-all-link" href="{{ "post/" | relURL }}">VIEW ALL ({{ len $sorted }}) →</a>
+    </div>
+
+    <div class="spec-table">
+      <div class="spec-head" aria-hidden="true">
+        <span>DATE</span>
+        <span>ARTICLE</span>
+        <span>TAGS</span>
+        <span>READ</span>
+      </div>
+      {{- range $sorted | first 12 }}
+      <div class="spec-row">
+        <time class="spec-date" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time>
+        <a class="spec-main" href="{{ .RelPermalink }}">
+          <div class="spec-title-line">
+            <span class="spec-title">{{ .Title }}</span>
+            <span class="spec-arrow" aria-hidden="true">↗</span>
+          </div>
+          {{- with .Params.description }}
+          <p class="spec-desc">{{ . }}</p>
+          {{- end }}
+        </a>
+        <div class="spec-tags">
+          {{- range first 2 (.Params.tags | default slice) }}
+          <a class="swiss-tag" href="{{ (printf "tags/%s/" (. | urlize)) | relURL }}">{{ . }}</a>
+          {{- end }}
+        </div>
+        <span class="spec-read">{{ .ReadingTime }}M</span>
+      </div>
+      {{- end }}
+    </div>
+  </section>
+
+  <section class="swiss-topics" aria-label="热门标签">
+    <div class="swiss-index-bar">
+      <span class="swiss-eyebrow">TOP TOPICS</span>
+      <a class="swiss-all-link" href="{{ "tags/" | relURL }}">ALL TAGS ({{ len site.Taxonomies.tags }}) →</a>
+    </div>
+    <div class="swiss-topics-row">
+      {{- range site.Taxonomies.tags.ByCount | first 14 }}
+      <a class="swiss-topic-pill" href="{{ .Page.RelPermalink }}">
+        <span>{{ .Page.Title }}</span>
+        <span class="swiss-topic-count">{{ .Count }}</span>
+      </a>
+      {{- end }}
+    </div>
+  </section>
+</div>
+{{ end }}

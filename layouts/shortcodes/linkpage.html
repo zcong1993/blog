@@ -1,1 +1,3 @@
-<a href="{{ .Get "page" | absURL }}">{{ .Get "page" | absURL }}</a>
+{{- $page := .Get "page" -}}
+{{- $url := strings.TrimPrefix "/" $page | absURL -}}
+<a href="{{ $url | safeURL }}">{{ $url }}</a>
