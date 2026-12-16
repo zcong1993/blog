@@ -677,19 +677,19 @@ a {
   color: var(--muted);
 }
 
-/* Asymmetric Two-Column Engineering Manual Article Layout (Wide 860px Code Column) */
+/* Asymmetric Two-Column Engineering Manual Article Layout (Unified 780px Column) */
 .swiss-article-layout {
   max-width: 1240px;
   margin: 0 auto;
   padding: 2.5rem 1.5rem 4.5rem;
   display: grid;
-  grid-template-columns: 235px minmax(0, 860px);
+  grid-template-columns: 235px minmax(0, 780px);
   column-gap: 3rem;
   align-items: start;
 }
 
 .swiss-article-layout.is-page {
-  grid-template-columns: minmax(0, 740px);
+  grid-template-columns: minmax(0, 780px);
   justify-content: center;
 }
 
@@ -833,17 +833,9 @@ a {
   color: var(--accent);
 }
 
-/* Article Main Column: 68ch reading measure + 860px wide code/figures/tables */
+/* Article Main Column: Unified 780px flush measure across prose, code, figures, and tables */
 .swiss-article {
   min-width: 0;
-}
-
-.swiss-article-header,
-.swiss-toc-mobile,
-.swiss-bottom-pager,
-.comments-section,
-.comments-preview {
-  max-width: 68ch;
 }
 
 .swiss-article-header {
@@ -918,17 +910,6 @@ a {
 
 .prose > *:first-child {
   margin-top: 0;
-}
-
-.prose > p,
-.prose > ul,
-.prose > ol,
-.prose > blockquote,
-.prose > h2,
-.prose > h3,
-.prose > h4,
-.prose > hr {
-  max-width: 68ch;
 }
 
 .prose p {
@@ -1660,7 +1641,7 @@ a {
 
 @media (max-width: 1080px) {
   .swiss-article-layout {
-    grid-template-columns: minmax(0, 820px);
+    grid-template-columns: minmax(0, 780px);
     justify-content: center;
   }
   .swiss-rail {
