@@ -1,40 +1,65 @@
-<svg xmlns="http://www.w3.org/2000/svg"
-     width="790"
-     height="440"
-     viewBox="-20 -20 790 440">
+<svg viewBox="0 0 792 498" width="792" height="498" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    text { font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', system-ui, sans-serif; }
+  </style>
+  <rect x="0" y="0" width="792" height="498" fill="#ffffff"/>
   <defs>
-<marker id="connector-arrow-0" markerUnits="userSpaceOnUse" markerWidth="40" markerHeight="40" refX="13.8" refY="0" orient="auto" overflow="visible"><path fill="#1e1e1e" stroke="none" d="M -1.2 0 L 7.5 -5 L 15 0 L 7.5 5 Z"/></marker>
-<marker id="connector-arrow-1" markerUnits="userSpaceOnUse" markerWidth="40" markerHeight="40" refX="13.8" refY="0" orient="auto" overflow="visible"><path fill="#1e1e1e" stroke="none" d="M -1.2 0 L 7.5 -5 L 15 0 L 7.5 5 Z"/></marker>
-<marker id="connector-arrow-2" markerUnits="userSpaceOnUse" markerWidth="40" markerHeight="40" refX="13.8" refY="0" orient="auto" overflow="visible"><path fill="#1e1e1e" stroke="none" d="M -1.2 0 L 7.5 -5 L 15 0 L 7.5 5 Z"/></marker>
-<marker id="connector-arrow-3" markerUnits="userSpaceOnUse" markerWidth="40" markerHeight="40" refX="13.8" refY="0" orient="auto" overflow="visible"><path fill="#1e1e1e" stroke="none" d="M -1.2 0 L 7.5 -5 L 15 0 L 7.5 5 Z"/></marker>
+    <filter id="card-shadow" x="-12%" y="-15%" width="124%" height="145%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.06"/>
+    </filter>
+    <marker id="dot-indigo" markerWidth="7" markerHeight="7" refX="3.5" refY="3.5" orient="auto" markerUnits="userSpaceOnUse">
+      <circle cx="3.5" cy="3.5" r="2.5" fill="#4f46e5"/>
+    </marker>
+    <marker id="arrow-indigo" markerWidth="10" markerHeight="10" refX="3" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1,1.5 L9,5 L1,8.5 L3,5 z" fill="#4f46e5"/>
+    </marker>
+    <marker id="dot-amber" markerWidth="7" markerHeight="7" refX="3.5" refY="3.5" orient="auto" markerUnits="userSpaceOnUse">
+      <circle cx="3.5" cy="3.5" r="2.5" fill="#d97706"/>
+    </marker>
+    <marker id="arrow-amber" markerWidth="10" markerHeight="10" refX="3" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1,1.5 L9,5 L1,8.5 L3,5 z" fill="#d97706"/>
+    </marker>
   </defs>
-<g id="o1:1" transform="translate(0, 0)"><rect x="0" y="0" width="750" height="400" fill="#fffce8" stroke="none" stroke-width="0" rx="0" ry="0"/></g>
-<g id="a1:1" transform="translate(189, 8.823)"><text font-size="18" font-family="Noto Sans SC" font-weight="bold" fill="#1e1e1e" text-anchor="middle" dominant-baseline="alphabetic" x="186"><tspan x="186" y="21.177"><tspan x="29.65" text-anchor="start">Eager vs Deferred Loading: 顺序倒置</tspan></tspan></text></g>
-<g id="o1:2" transform="translate(25, 50)"><rect x="0" y="0" width="330" height="280" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-dasharray="10 6" rx="8" ry="8"/></g>
-<g id="a1:2" transform="translate(35, 52.0585)"><text font-size="11" font-family="Noto Sans SC" font-weight="normal" fill="#1e1e1e" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="12.942"><tspan x="0" text-anchor="start">Eager Loading</tspan></tspan></text></g>
-<g id="o1:3" transform="translate(50, 80)"><rect x="0" y="0" width="280" height="39" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="2" rx="6" ry="6"/></g>
-<g id="a1:3" transform="translate(90.5, 88.7055)"><text font-size="13" font-family="Noto Sans SC" font-weight="bold" fill="#1e1e1e" text-anchor="middle" dominant-baseline="alphabetic" x="99.5"><tspan x="99.5" y="15.295"><tspan x="13.955" text-anchor="start">1. 读取全部 tool description</tspan></tspan></text></g>
-<g id="c1:1" transform="translate(190, 124)"><path fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="butt" stroke-linejoin="round" marker-end="url(#connector-arrow-0)" stroke-dasharray="0 0 0.1999999999999993 13.8" d="M 0 0 L 0 14"/></g>
-<g id="o1:4" transform="translate(50, 152)"><rect x="0" y="0" width="280" height="39" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="2" rx="6" ry="6"/></g>
-<g id="a1:4" transform="translate(115.5, 160.7055)"><text font-size="13" font-family="Noto Sans SC" font-weight="bold" fill="#1e1e1e" text-anchor="middle" dominant-baseline="alphabetic" x="74.5"><tspan x="74.5" y="15.295"><tspan x="13.8" text-anchor="start">2. 基于描述选择 tool</tspan></tspan></text></g>
-<g id="c1:2" transform="translate(190, 196)"><path fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="butt" stroke-linejoin="round" marker-end="url(#connector-arrow-1)" stroke-dasharray="0 0 0.1999999999999993 13.8" d="M 0 0 L 0 14"/></g>
-<g id="o1:5" transform="translate(50, 224)"><rect x="0" y="0" width="280" height="39" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="2" rx="6" ry="6"/></g>
-<g id="a1:5" transform="translate(147, 232.7055)"><text font-size="13" font-family="Noto Sans SC" font-weight="bold" fill="#1e1e1e" text-anchor="middle" dominant-baseline="alphabetic" x="43"><tspan x="43" y="15.295"><tspan x="8.3" text-anchor="start">3. 调用 tool</tspan></tspan></text></g>
-<g id="a1:6" transform="translate(130, 279.0585)"><text font-size="11" font-family="Noto Sans SC" font-weight="bold" fill="#099268" text-anchor="middle" dominant-baseline="alphabetic" x="60"><tspan x="60" y="12.942"><tspan x="12.965" text-anchor="start">信息完整, 选择准确</tspan></tspan></text></g>
-<g id="a1:7" transform="translate(113.5, 298.235)"><text font-size="10" font-family="Noto Sans SC" font-weight="normal" fill="#e03131" text-anchor="middle" dominant-baseline="alphabetic" x="76.5"><tspan x="76.5" y="11.765"><tspan x="1.345" text-anchor="start">但 schema 常驻上下文 (~60K tok)</tspan></tspan></text></g>
-<g id="o1:6" transform="translate(395, 50)"><rect x="0" y="0" width="330" height="280" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-dasharray="10 6" rx="8" ry="8"/></g>
-<g id="a1:8" transform="translate(405, 52.0585)"><text font-size="11" font-family="Noto Sans SC" font-weight="normal" fill="#1e1e1e" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="12.942"><tspan x="0" text-anchor="start">Deferred Loading</tspan></tspan></text></g>
-<g id="o1:7" transform="translate(420, 80)"><rect x="0" y="0" width="280" height="39" fill="#ffc9c9" stroke="#1e1e1e" stroke-width="2" rx="6" ry="6"/></g>
-<g id="a1:9" transform="translate(483, 88.7055)"><text font-size="13" font-family="Noto Sans SC" font-weight="bold" fill="#1e1e1e" text-anchor="middle" dominant-baseline="alphabetic" x="77"><tspan x="77" y="15.295"><tspan x="14.825" text-anchor="start">1. 只看 tool 名称列表</tspan></tspan></text></g>
-<g id="c1:3" transform="translate(560, 124)"><path fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="butt" stroke-linejoin="round" marker-end="url(#connector-arrow-2)" stroke-dasharray="0 0 0.1999999999999993 13.8" d="M 0 0 L 0 14"/></g>
-<g id="o1:8" transform="translate(420, 152)"><rect x="0" y="0" width="280" height="39" fill="#ffc9c9" stroke="#1e1e1e" stroke-width="2" rx="6" ry="6"/></g>
-<g id="a1:10" transform="translate(493.5, 160.7055)"><text font-size="13" font-family="Noto Sans SC" font-weight="bold" fill="#1e1e1e" text-anchor="middle" dominant-baseline="alphabetic" x="66.5"><tspan x="66.5" y="15.295"><tspan x="12.3" text-anchor="start">2. 猜名字选择 tool</tspan></tspan></text></g>
-<g id="c1:4" transform="translate(560, 196)"><path fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="butt" stroke-linejoin="round" marker-end="url(#connector-arrow-3)" stroke-dasharray="0 0 0.1999999999999993 13.8" d="M 0 0 L 0 14"/></g>
-<g id="o1:9" transform="translate(420, 224)"><rect x="0" y="0" width="280" height="39" fill="#fff3bf" stroke="#1e1e1e" stroke-width="2" rx="6" ry="6"/></g>
-<g id="a1:11" transform="translate(466, 232.7055)"><text font-size="13" font-family="Noto Sans SC" font-weight="bold" fill="#1e1e1e" text-anchor="middle" dominant-baseline="alphabetic" x="94"><tspan x="94" y="15.295"><tspan x="15.945" text-anchor="start">3. 再读 description + 调用</tspan></tspan></text></g>
-<g id="a1:12" transform="translate(489.5, 279.0585)"><text font-size="11" font-family="Noto Sans SC" font-weight="bold" fill="#099268" text-anchor="middle" dominant-baseline="alphabetic" x="70.5"><tspan x="70.5" y="12.942"><tspan x="14.115" text-anchor="start">节省了 schema 上下文</tspan></tspan></text></g>
-<g id="a1:13" transform="translate(494.5, 298.235)"><text font-size="10" font-family="Noto Sans SC" font-weight="normal" fill="#e03131" text-anchor="middle" dominant-baseline="alphabetic" x="65.5"><tspan x="65.5" y="11.765"><tspan x="1" text-anchor="start">但选择准确性下降 (顺序倒置)</tspan></tspan></text></g>
-<g id="o1:10" transform="translate(70, 348)"><rect x="0" y="0" width="610" height="36" fill="#ffc9c9" stroke="#1e1e1e" stroke-width="1.5" rx="6" ry="6"/></g>
-<g id="a1:14" transform="translate(249, 352.0585)"><text font-size="11" font-family="Noto Sans SC" font-weight="bold" fill="#1e1e1e" text-anchor="middle" dominant-baseline="alphabetic" x="126"><tspan x="126" y="12.942"><tspan x="20.935" text-anchor="start">Deferred Loading 只缓解了 Schema 陷阱</tspan></tspan></text></g>
-<g id="a1:15" transform="translate(239, 367.235)"><text font-size="10" font-family="Noto Sans SC" font-weight="normal" fill="#e03131" text-anchor="middle" dominant-baseline="alphabetic" x="136"><tspan x="136" y="11.765"><tspan x="0.475" text-anchor="start">Response 陷阱依然敞着: callTool 返回值该灌多少还是灌多少</tspan></tspan></text></g>
+
+  <text x="30" y="42" font-size="16" font-weight="700" fill="#0f172a" text-anchor="start">Eager vs Deferred Loading：顺序倒置</text>
+  <text x="30" y="61" font-size="11.5" fill="#64748b" text-anchor="start">Deferred 只解决 schema 膨胀，response 陷阱依旧</text>
+
+  <!-- Eager panel -->
+  <rect x="30" y="84" width="351" height="304" rx="20" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="48" y="109" font-size="12" font-weight="600" fill="#334155" text-anchor="start">Eager Loading</text>
+
+  <rect x="46" y="124" width="319" height="44" rx="14" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <text x="205.5" y="150" font-size="12" font-weight="600" fill="#3730a3" text-anchor="middle">1. 读取全部 tool description</text>
+  <rect x="46" y="202" width="319" height="44" rx="14" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <text x="205.5" y="228" font-size="12" font-weight="600" fill="#3730a3" text-anchor="middle">2. 基于描述选择 tool</text>
+  <rect x="46" y="280" width="319" height="44" rx="14" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <text x="205.5" y="306" font-size="12" font-weight="600" fill="#3730a3" text-anchor="middle">3. 调用 tool</text>
+
+  <path d="M205.5,173 L205.5,191" fill="none" stroke="#4f46e5" stroke-width="1.8" marker-start="url(#dot-indigo)" marker-end="url(#arrow-indigo)"/>
+  <path d="M205.5,251 L205.5,269" fill="none" stroke="#4f46e5" stroke-width="1.8" marker-start="url(#dot-indigo)" marker-end="url(#arrow-indigo)"/>
+
+  <text x="205.5" y="348" font-size="11" font-weight="600" fill="#065f46" text-anchor="middle">信息完整，选择准确</text>
+  <text x="205.5" y="366" font-size="10.5" fill="#64748b" text-anchor="middle">但 schema 常驻上下文 (~60K tokens)</text>
+
+  <!-- Deferred panel -->
+  <rect x="411" y="84" width="351" height="304" rx="20" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="429" y="109" font-size="12" font-weight="600" fill="#334155" text-anchor="start">Deferred Loading</text>
+
+  <rect x="427" y="124" width="319" height="44" rx="14" fill="#fffbeb" stroke="#fde68a" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <text x="586.5" y="150" font-size="12" font-weight="600" fill="#92400e" text-anchor="middle">1. 只看 tool 名称列表</text>
+  <rect x="427" y="202" width="319" height="44" rx="14" fill="#fffbeb" stroke="#fde68a" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <text x="586.5" y="228" font-size="12" font-weight="600" fill="#92400e" text-anchor="middle">2. 猜名字选择 tool</text>
+  <rect x="427" y="280" width="319" height="44" rx="14" fill="#fffbeb" stroke="#fde68a" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <text x="586.5" y="306" font-size="12" font-weight="600" fill="#92400e" text-anchor="middle">3. 再读 description + 调用</text>
+
+  <path d="M586.5,173 L586.5,191" fill="none" stroke="#d97706" stroke-width="1.8" marker-start="url(#dot-amber)" marker-end="url(#arrow-amber)"/>
+  <path d="M586.5,251 L586.5,269" fill="none" stroke="#d97706" stroke-width="1.8" marker-start="url(#dot-amber)" marker-end="url(#arrow-amber)"/>
+
+  <text x="586.5" y="348" font-size="11" font-weight="600" fill="#92400e" text-anchor="middle">节省了 schema 上下文</text>
+  <text x="586.5" y="366" font-size="10.5" fill="#64748b" text-anchor="middle">但选择准确性下降（顺序倒置）</text>
+
+  <!-- Warning banner -->
+  <rect x="30" y="412" width="732" height="56" rx="14" fill="#fff1f2" stroke="#fecdd3" stroke-width="1.2"/>
+  <text x="396" y="432" font-size="12" font-weight="600" fill="#9f1239" text-anchor="middle">Deferred Loading 只缓解了 Schema 陷阱</text>
+  <text x="396" y="450" font-size="10.5" fill="#9f1239" text-anchor="middle">Response 陷阱依然敞着：callTool 返回值该灌多少还是灌多少</text>
 </svg>

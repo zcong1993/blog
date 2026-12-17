@@ -1,44 +1,102 @@
-<svg xmlns="http://www.w3.org/2000/svg"
-     width="690"
-     height="460"
-     viewBox="-20 -20 690 460">
+<svg viewBox="0 0 792 708" width="792" height="708" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    text { font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', system-ui, sans-serif; }
+  </style>
+  <rect x="0" y="0" width="792" height="708" fill="#ffffff"/>
   <defs>
-<marker id="connector-arrow-0" markerUnits="userSpaceOnUse" markerWidth="40" markerHeight="40" refX="13.8" refY="0" orient="auto" overflow="visible"><path fill="#1e1e1e" stroke="none" d="M -1.2 0 L 7.5 -5 L 15 0 L 7.5 5 Z"/></marker>
-<marker id="connector-arrow-1" markerUnits="userSpaceOnUse" markerWidth="40" markerHeight="40" refX="13.8" refY="0" orient="auto" overflow="visible"><path fill="#1e1e1e" stroke="none" d="M -1.2 0 L 7.5 -5 L 15 0 L 7.5 5 Z"/></marker>
-<marker id="connector-arrow-2" markerUnits="userSpaceOnUse" markerWidth="40" markerHeight="40" refX="13.8" refY="0" orient="auto" overflow="visible"><path fill="#1e1e1e" stroke="none" d="M -1.2 0 L 7.5 -5 L 15 0 L 7.5 5 Z"/></marker>
-<marker id="connector-arrow-3" markerUnits="userSpaceOnUse" markerWidth="40" markerHeight="40" refX="13.8" refY="0" orient="auto" overflow="visible"><path fill="#1e1e1e" stroke="none" d="M -1.2 0 L 7.5 -5 L 15 0 L 7.5 5 Z"/></marker>
-<marker id="connector-arrow-4" markerUnits="userSpaceOnUse" markerWidth="40" markerHeight="40" refX="13.8" refY="0" orient="auto" overflow="visible"><path fill="#1e1e1e" stroke="none" d="M -1.2 0 L 7.5 -5 L 15 0 L 7.5 5 Z"/></marker>
-<marker id="connector-arrow-5" markerUnits="userSpaceOnUse" markerWidth="40" markerHeight="40" refX="13.8" refY="0" orient="auto" overflow="visible"><path fill="#099268" stroke="none" d="M -1.2 0 L 7.5 -5 L 15 0 L 7.5 5 Z"/></marker>
+    <filter id="card-shadow" x="-12%" y="-15%" width="124%" height="145%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.06"/>
+    </filter>
+    <marker id="dot-indigo" markerWidth="7" markerHeight="7" refX="3.5" refY="3.5" orient="auto" markerUnits="userSpaceOnUse">
+      <circle cx="3.5" cy="3.5" r="2.5" fill="#4f46e5"/>
+    </marker>
+    <marker id="arrow-indigo" markerWidth="10" markerHeight="10" refX="3" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1,1.5 L9,5 L1,8.5 L3,5 z" fill="#4f46e5"/>
+    </marker>
+    <marker id="dot-amber" markerWidth="7" markerHeight="7" refX="3.5" refY="3.5" orient="auto" markerUnits="userSpaceOnUse">
+      <circle cx="3.5" cy="3.5" r="2.5" fill="#d97706"/>
+    </marker>
+    <marker id="arrow-amber" markerWidth="10" markerHeight="10" refX="3" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1,1.5 L9,5 L1,8.5 L3,5 z" fill="#d97706"/>
+    </marker>
+    <marker id="dot" markerWidth="7" markerHeight="7" refX="3.5" refY="3.5" orient="auto" markerUnits="userSpaceOnUse">
+      <circle cx="3.5" cy="3.5" r="2.5" fill="#64748b"/>
+    </marker>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="3" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1,1.5 L9,5 L1,8.5 L3,5 z" fill="#64748b"/>
+    </marker>
+    <marker id="dot-emerald" markerWidth="7" markerHeight="7" refX="3.5" refY="3.5" orient="auto" markerUnits="userSpaceOnUse">
+      <circle cx="3.5" cy="3.5" r="2.5" fill="#059669"/>
+    </marker>
+    <marker id="arrow-emerald" markerWidth="10" markerHeight="10" refX="3" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1,1.5 L9,5 L1,8.5 L3,5 z" fill="#059669"/>
+    </marker>
   </defs>
-<g id="o1:1" transform="translate(0, 0)"><rect x="0" y="0" width="650" height="420" fill="#fffce8" stroke="none" stroke-width="0" rx="0" ry="0"/></g>
-<g id="a1:1" transform="translate(228.5, 8.823)"><text font-size="18" font-family="Noto Sans SC" font-weight="bold" fill="#1e1e1e" text-anchor="middle" dominant-baseline="alphabetic" x="96.5"><tspan x="96.5" y="21.177"><tspan x="14.72" text-anchor="start">mcp-cli + Skill 模式</tspan></tspan></text></g>
-<g id="o1:2" transform="translate(40, 48)"><rect x="0" y="0" width="120" height="33" fill="#d0bfff" stroke="#1e1e1e" stroke-width="2" rx="6" ry="6"/></g>
-<g id="a1:2" transform="translate(77, 54.7055)"><text font-size="13" font-family="Noto Sans SC" font-weight="bold" fill="#1e1e1e" text-anchor="middle" dominant-baseline="alphabetic" x="23"><tspan x="23" y="15.295"><tspan x="4.395" text-anchor="start">Agent</tspan></tspan></text></g>
-<g id="o1:3" transform="translate(250, 48)"><rect x="0" y="0" width="120" height="33" fill="#ffd8a8" stroke="#1e1e1e" stroke-width="2" rx="6" ry="6"/></g>
-<g id="a1:3" transform="translate(282.5, 54.7055)"><text font-size="13" font-family="Noto Sans SC" font-weight="bold" fill="#1e1e1e" text-anchor="middle" dominant-baseline="alphabetic" x="27.5"><tspan x="27.5" y="15.295"><tspan x="3.75" text-anchor="start">mcp-cli</tspan></tspan></text></g>
-<g id="o1:4" transform="translate(450, 48)"><rect x="0" y="0" width="120" height="33" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="2" rx="6" ry="6"/></g>
-<g id="a1:4" transform="translate(476.5, 54.7055)"><text font-size="13" font-family="Noto Sans SC" font-weight="bold" fill="#1e1e1e" text-anchor="middle" dominant-baseline="alphabetic" x="33.5"><tspan x="33.5" y="15.295"><tspan x="6.8" text-anchor="start">Server A</tspan></tspan></text></g>
-<g id="c1:1" transform="translate(100, 81)"><path fill="none" stroke="#1e1e1e" stroke-width="2" stroke-dasharray="8 5" d="M 0 0 L 0 307"/></g>
-<g id="c1:2" transform="translate(310, 81)"><path fill="none" stroke="#1e1e1e" stroke-width="2" stroke-dasharray="8 5" d="M 0 0 L 0 307"/></g>
-<g id="c1:3" transform="translate(510, 81)"><path fill="none" stroke="#1e1e1e" stroke-width="2" stroke-dasharray="8 5" d="M 0 0 L 0 307"/></g>
-<g id="a1:5" transform="translate(57, 93.235)"><text font-size="10" font-family="Noto Sans SC" font-weight="normal" fill="#099268" text-anchor="middle" dominant-baseline="alphabetic" x="43"><tspan x="43" y="11.765"><tspan x="2.835" text-anchor="start">启动: 零 MCP 连接</tspan></tspan></text></g>
-<g id="a1:6" transform="translate(64, 107.235)"><text font-size="10" font-family="Noto Sans SC" font-weight="normal" fill="#099268" text-anchor="middle" dominant-baseline="alphabetic" x="36"><tspan x="36" y="11.765"><tspan x="0.62" text-anchor="start">零 schema 开销</tspan></tspan></text></g>
-<g id="c1:4" transform="translate(112, 145)"><path fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="butt" stroke-linejoin="round" marker-end="url(#connector-arrow-0)" stroke-dasharray="0 0 75.2 13.8" d="M 0 0 L 38 0 L 38 15 L 2 15"/></g>
-<g id="a1:7" transform="translate(170, 143.235)"><text font-size="10" font-family="Noto Sans SC" font-weight="normal" fill="#1e1e1e" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="11.765"><tspan x="0" text-anchor="start">用户提问</tspan></tspan></text></g>
-<g id="c1:5" transform="translate(112, 182)"><path fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="butt" stroke-linejoin="round" marker-end="url(#connector-arrow-1)" stroke-dasharray="0 0 75.2 13.8" d="M 0 0 L 38 0 L 38 15 L 2 15"/></g>
-<g id="a1:8" transform="translate(170, 180.235)"><text font-size="10" font-family="Noto Sans SC" font-weight="normal" fill="#1e1e1e" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="11.765"><tspan x="0" text-anchor="start">Skill 匹配 -&gt; 指定 tool-3</tspan></tspan></text></g>
-<g id="c1:6" transform="translate(105, 225)"><path fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="butt" stroke-linejoin="round" marker-end="url(#connector-arrow-2)" stroke-dasharray="0 0 177.2 13.8" d="M 0 0 L 191 0"/></g>
-<g id="a1:9" transform="translate(156, 208.235)"><text font-size="10" font-family="Noto Sans SC" font-weight="normal" fill="#1e1e1e" text-anchor="middle" dominant-baseline="alphabetic" x="44"><tspan x="44" y="11.765"><tspan x="0.125" text-anchor="start">call -s A tool-3 '{...}'</tspan></tspan></text></g>
-<g id="c1:7" transform="translate(315, 255)"><path fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="butt" stroke-linejoin="round" marker-end="url(#connector-arrow-3)" stroke-dasharray="0 0 167.2 13.8" d="M 0 0 L 181 0"/></g>
-<g id="a1:10" transform="translate(348, 238.235)"><text font-size="10" font-family="Noto Sans SC" font-weight="normal" fill="#1e1e1e" text-anchor="middle" dominant-baseline="alphabetic" x="57"><tspan x="57" y="11.765"><tspan x="-2.16" text-anchor="start">connect + callTool(tool-3)</tspan></tspan></text></g>
-<g id="c1:8" transform="translate(324, 290)"><path fill="none" stroke="#1e1e1e" stroke-width="2" stroke-dasharray="8 4" marker-end="url(#connector-arrow-4)" d="M 172 0 L 0 0"/></g>
-<g id="a1:11" transform="translate(385, 273.235)"><text font-size="10" font-family="Noto Sans SC" font-weight="normal" fill="#1e1e1e" text-anchor="middle" dominant-baseline="alphabetic" x="20"><tspan x="20" y="11.765"><tspan x="0" text-anchor="start">原始结果</tspan></tspan></text></g>
-<g id="o1:5" transform="translate(298, 302)"><rect x="0" y="0" width="24" height="28" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5" rx="3" ry="3"/></g>
-<g id="a1:12" transform="translate(335, 304.235)"><text font-size="10" font-family="Noto Sans SC" font-weight="normal" fill="#099268" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="11.765"><tspan x="0" text-anchor="start">| jq / head 裁剪</tspan></tspan></text></g>
-<g id="c1:9" transform="translate(114, 350)"><path fill="none" stroke="#099268" stroke-width="2" stroke-dasharray="8 4" marker-end="url(#connector-arrow-5)" d="M 182 0 L 0 0"/></g>
-<g id="a1:13" transform="translate(165, 333.235)"><text font-size="10" font-family="Noto Sans SC" font-weight="normal" fill="#099268" text-anchor="middle" dominant-baseline="alphabetic" x="35"><tspan x="35" y="11.765"><tspan x="0" text-anchor="start">裁剪后精确信息</tspan></tspan></text></g>
-<g id="o1:6" transform="translate(88, 358)"><rect x="0" y="0" width="24" height="22" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5" rx="3" ry="3"/></g>
-<g id="a1:14" transform="translate(125, 361.235)"><text font-size="10" font-family="Noto Sans SC" font-weight="normal" fill="#099268" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="11.765"><tspan x="0" text-anchor="start">只有需要的信息进入上下文</tspan></tspan></text></g>
-<g id="o1:7" transform="translate(70, 392)"><rect x="0" y="0" width="510" height="24" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5" rx="6" ry="6"/></g>
-<g id="a1:15" transform="translate(156, 396.0585)"><text font-size="11" font-family="Noto Sans SC" font-weight="bold" fill="#1e1e1e" text-anchor="middle" dominant-baseline="alphabetic" x="169"><tspan x="169" y="12.942"><tspan x="31.905" text-anchor="start">同样的 Skill 选择逻辑, 但启动零开销 + response 可裁剪</tspan></tspan></text></g>
+
+  <text x="30" y="42" font-size="16" font-weight="700" fill="#0f172a" text-anchor="start">mcp-cli + Skill 模式：按需连接与裁剪</text>
+  <text x="30" y="61" font-size="11.5" fill="#64748b" text-anchor="start">同样的 Skill 选择逻辑，启动零 MCP 连接，response 经 shell pipe 裁剪</text>
+
+  <!-- Participant cards -->
+  <rect x="30" y="84" width="216" height="48" rx="14" fill="#f5f3ff" stroke="#ddd6fe" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <text x="138" y="112" font-size="12.5" font-weight="600" fill="#5b21b6" text-anchor="middle">Agent</text>
+  <rect x="288" y="84" width="216" height="48" rx="14" fill="#fffbeb" stroke="#fde68a" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <text x="396" y="112" font-size="12.5" font-weight="600" fill="#92400e" text-anchor="middle">mcp-cli</text>
+  <rect x="546" y="84" width="216" height="48" rx="14" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <text x="654" y="112" font-size="12.5" font-weight="600" fill="#3730a3" text-anchor="middle">Server A</text>
+
+  <!-- Lifelines -->
+  <path d="M138,132 L138,610" fill="none" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="4,4"/>
+  <path d="M396,132 L396,610" fill="none" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="4,4"/>
+  <path d="M654,132 L654,610" fill="none" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="4,4"/>
+
+  <!-- Agent startup / user / skill cards -->
+  <rect x="30" y="150" width="200" height="50" rx="14" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <text x="44" y="171" font-size="11.5" font-weight="600" fill="#065f46" text-anchor="start">启动：零 MCP 连接</text>
+  <text x="44" y="188" font-size="10.5" fill="#64748b" text-anchor="start">零 schema 开销</text>
+
+  <rect x="30" y="218" width="200" height="38" rx="14" fill="#f5f3ff" stroke="#ddd6fe" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <text x="44" y="241" font-size="11.5" font-weight="600" fill="#5b21b6" text-anchor="start">用户提问</text>
+
+  <rect x="30" y="274" width="200" height="50" rx="14" fill="#f5f3ff" stroke="#ddd6fe" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <text x="44" y="295" font-size="11.5" font-weight="600" fill="#5b21b6" text-anchor="start">Skill 匹配</text>
+  <text x="44" y="312" font-size="10" fill="#64748b" text-anchor="start">指定 Server A · tool-3</text>
+
+  <!-- call command -->
+  <path d="M143,356 L385,356" fill="none" stroke="#4f46e5" stroke-width="1.8" marker-start="url(#dot-indigo)" marker-end="url(#arrow-indigo)"/>
+  <g data-role="edge-label">
+    <rect x="190" y="346" width="148" height="20" rx="10" fill="#ffffff" stroke="#c7d2fe" stroke-width="1"/>
+    <text x="264" y="359.5" font-size="10" font-weight="500" fill="#3730a3" text-anchor="middle">call -s A tool-3 '{...}'</text>
+  </g>
+
+  <!-- mcp-cli to Server A -->
+  <path d="M401,400 L643,400" fill="none" stroke="#d97706" stroke-width="1.8" marker-start="url(#dot-amber)" marker-end="url(#arrow-amber)"/>
+  <g data-role="edge-label">
+    <rect x="444" y="390" width="156" height="20" rx="10" fill="#ffffff" stroke="#fde68a" stroke-width="1"/>
+    <text x="522" y="403.5" font-size="10" font-weight="500" fill="#92400e" text-anchor="middle">connect + callTool(tool-3)</text>
+  </g>
+
+  <!-- raw result -->
+  <path d="M649,444 L407,444" fill="none" stroke="#64748b" stroke-width="1.8" marker-start="url(#dot)" marker-end="url(#arrow)"/>
+  <g data-role="edge-label">
+    <rect x="501" y="434" width="54" height="20" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+    <text x="528" y="447.5" font-size="10" font-weight="500" fill="#334155" text-anchor="middle">原始结果</text>
+  </g>
+
+  <!-- jq pipe -->
+  <rect x="280" y="474" width="232" height="46" rx="14" fill="#fffbeb" stroke="#fde68a" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <text x="396" y="501" font-size="12" font-weight="600" fill="#92400e" text-anchor="middle">| jq / head 裁剪</text>
+
+  <!-- trimmed result -->
+  <path d="M391,548 L149,548" fill="none" stroke="#059669" stroke-width="1.8" marker-start="url(#dot-emerald)" marker-end="url(#arrow-emerald)"/>
+  <g data-role="edge-label">
+    <rect x="228" y="538" width="84" height="20" rx="10" fill="#ffffff" stroke="#a7f3d0" stroke-width="1"/>
+    <text x="270" y="551.5" font-size="10" font-weight="500" fill="#065f46" text-anchor="middle">裁剪后精确信息</text>
+  </g>
+
+  <rect x="30" y="570" width="210" height="40" rx="14" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <text x="44" y="594" font-size="11" font-weight="500" fill="#065f46" text-anchor="start">只有需要的信息进入上下文</text>
+
+  <!-- Summary banner -->
+  <rect x="30" y="634" width="732" height="44" rx="14" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1.2"/>
+  <text x="396" y="660" font-size="11" font-weight="600" fill="#065f46" text-anchor="middle">同样的 Skill 选择逻辑，但启动零开销 + response 可裁剪</text>
 </svg>

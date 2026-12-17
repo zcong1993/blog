@@ -1,25 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg"
-     width="620"
-     height="460"
-     viewBox="-20 -20 620 460">
-<g id="o1:1" transform="translate(0, 0)"><rect x="0" y="0" width="580" height="420" fill="#fffce8" stroke="none" stroke-width="0" rx="0" ry="0"/></g>
-<g id="a1:1" transform="translate(162.5, 8.823)"><text font-size="18" font-family="Noto Sans SC" font-weight="bold" fill="#1e1e1e" text-anchor="middle" dominant-baseline="alphabetic" x="127.5"><tspan x="127.5" y="21.177"><tspan x="23.89" text-anchor="start">Response 陷阱: 三方权衡</tspan></tspan></text></g>
-<g id="o1:2" transform="translate(88, 68)"><path fill="none" stroke="#1e1e1e" stroke-width="2" d="M 202 242 L 7.37913363186281 242 Q 0 242 4.274046904221481 236.87962522204504 L 198.89561432150066 3.7199553865957102 Q 202.00071199372053 0 205.1057951201433 3.7199641840864306 L 399.72599056865556 236.87963401953573 Q 404 242 396.6208964976542 242 Z"/></g>
-<g id="o1:3" transform="translate(218, 48)"><rect x="0" y="0" width="144" height="39" fill="#ffc9c9" stroke="#1e1e1e" stroke-width="2" rx="6" ry="6"/></g>
-<g id="a1:2" transform="translate(247, 56.7055)"><text font-size="13" font-family="Noto Sans SC" font-weight="bold" fill="#1e1e1e" text-anchor="middle" dominant-baseline="alphabetic" x="43"><tspan x="43" y="15.295"><tspan x="9.25" text-anchor="start">Token 效率</tspan></tspan></text></g>
-<g id="o1:4" transform="translate(18, 298)"><rect x="0" y="0" width="150" height="39" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="2" rx="6" ry="6"/></g>
-<g id="a1:3" transform="translate(43, 306.7055)"><text font-size="13" font-family="Noto Sans SC" font-weight="bold" fill="#1e1e1e" text-anchor="middle" dominant-baseline="alphabetic" x="50"><tspan x="50" y="15.295"><tspan x="11" text-anchor="start">服务端复杂度</tspan></tspan></text></g>
-<g id="o1:5" transform="translate(412, 298)"><rect x="0" y="0" width="150" height="39" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="2" rx="6" ry="6"/></g>
-<g id="a1:4" transform="translate(437, 306.7055)"><text font-size="13" font-family="Noto Sans SC" font-weight="bold" fill="#1e1e1e" text-anchor="middle" dominant-baseline="alphabetic" x="50"><tspan x="50" y="15.295"><tspan x="11" text-anchor="start">客户端易用性</tspan></tspan></text></g>
-<g id="a1:5" transform="translate(131.37508, 195.50111) rotate(-54)"><text font-size="10" font-family="Noto Sans SC" font-weight="normal" fill="#1e1e1e" text-anchor="middle" dominant-baseline="alphabetic" x="24"><tspan x="24" y="11.765"><tspan x="-0.44" text-anchor="start">要省 token</tspan></tspan></text></g>
-<g id="a1:6" transform="translate(134.90942, 221.4003) rotate(-54)"><text font-size="10" font-family="Noto Sans SC" font-weight="normal" fill="#1e1e1e" text-anchor="middle" dominant-baseline="alphabetic" x="35"><tspan x="35" y="11.765"><tspan x="0" text-anchor="start">就得拆精细接口</tspan></tspan></text></g>
-<g id="a1:7" transform="translate(414.82346, 155.85928) rotate(54)"><text font-size="10" font-family="Noto Sans SC" font-weight="normal" fill="#1e1e1e" text-anchor="middle" dominant-baseline="alphabetic" x="25"><tspan x="25" y="11.765"><tspan x="0" text-anchor="start">接口越精细</tspan></tspan></text></g>
-<g id="a1:8" transform="translate(399.82727, 165.98264) rotate(54)"><text font-size="10" font-family="Noto Sans SC" font-weight="normal" fill="#1e1e1e" text-anchor="middle" dominant-baseline="alphabetic" x="33.5"><tspan x="33.5" y="11.765"><tspan x="-0.67" text-anchor="start">client 选择越难</tspan></tspan></text></g>
-<g id="a1:9" transform="translate(206, 278.235)"><text font-size="10" font-family="Noto Sans SC" font-weight="normal" fill="#1e1e1e" text-anchor="middle" dominant-baseline="alphabetic" x="84"><tspan x="84" y="11.765"><tspan x="0.93" text-anchor="start">大而全的接口: 简单易用但 token 爆炸</tspan></tspan></text></g>
-<g id="o1:6" transform="translate(195, 195)"><rect x="0" y="0" width="190" height="50" fill="#fff3bf" stroke="#1e1e1e" stroke-width="1.5" rx="6" ry="6"/></g>
-<g id="a1:10" transform="translate(243.5, 203.0585)"><text font-size="11" font-family="Noto Sans SC" font-weight="bold" fill="#1e1e1e" text-anchor="middle" dominant-baseline="alphabetic" x="46.5"><tspan x="46.5" y="12.942"><tspan x="11.285" text-anchor="start">MCP 协议内部</tspan></tspan></text></g>
-<g id="a1:11" transform="translate(234, 221.0585)"><text font-size="11" font-family="Noto Sans SC" font-weight="bold" fill="#1e1e1e" text-anchor="middle" dominant-baseline="alphabetic" x="56"><tspan x="56" y="12.942"><tspan x="12" text-anchor="start">无法同时满足三者</tspan></tspan></text></g>
-<g id="a1:12" transform="translate(165, 352.0585)"><text font-size="11" font-family="Noto Sans SC" font-weight="normal" fill="#1e1e1e" text-anchor="middle" dominant-baseline="alphabetic" x="125"><tspan x="125" y="12.942"><tspan x="3.98" text-anchor="start">拆精细接口 = 在 MCP server 层重新实现 GraphQL</tspan></tspan></text></g>
-<g id="a1:13" transform="translate(149, 370.0585)"><text font-size="11" font-family="Noto Sans SC" font-weight="normal" fill="#1e1e1e" text-anchor="middle" dominant-baseline="alphabetic" x="141"><tspan x="141" y="12.942"><tspan x="2.78" text-anchor="start">精细化 tool 越多, LLM 选择越难 -&gt; schema 膨胀恶性循环</tspan></tspan></text></g>
-<g id="a1:14" transform="translate(183, 392.0585)"><text font-size="11" font-family="Noto Sans SC" font-weight="bold" fill="#e03131" text-anchor="middle" dominant-baseline="alphabetic" x="107"><tspan x="107" y="12.942"><tspan x="21.465" text-anchor="start">本质是转移复杂度, 不是消除复杂度</tspan></tspan></text></g>
+<svg viewBox="0 0 792 546" width="792" height="546" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    text { font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', system-ui, sans-serif; }
+  </style>
+  <rect x="0" y="0" width="792" height="546" fill="#ffffff"/>
+  <defs>
+    <filter id="card-shadow" x="-12%" y="-15%" width="124%" height="145%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.06"/>
+    </filter>
+    <marker id="dot" markerWidth="7" markerHeight="7" refX="3.5" refY="3.5" orient="auto" markerUnits="userSpaceOnUse">
+      <circle cx="3.5" cy="3.5" r="2.5" fill="#64748b"/>
+    </marker>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="3" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1,1.5 L9,5 L1,8.5 L3,5 z" fill="#64748b"/>
+    </marker>
+  </defs>
+
+  <text x="30" y="42" font-size="16" font-weight="700" fill="#0f172a" text-anchor="start">Response 陷阱：三方权衡</text>
+  <text x="30" y="61" font-size="11.5" fill="#64748b" text-anchor="start">服务端复杂度、客户端易用性、token 效率——MCP 协议内部无法同时满足</text>
+
+  <!-- Backdrop panel -->
+  <rect x="30" y="84" width="732" height="330" rx="20" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+
+  <!-- Connectors (painted before cards) -->
+  <path d="M330,165 C 245,205 175,240 175,305" fill="none" stroke="#64748b" stroke-width="1.8" marker-start="url(#dot)" marker-end="url(#arrow)"/>
+  <path d="M462,165 C 547,205 617,240 617,305" fill="none" stroke="#64748b" stroke-width="1.8" marker-start="url(#dot)" marker-end="url(#arrow)"/>
+  <path d="M275,344 L511,344" fill="none" stroke="#64748b" stroke-width="1.8" marker-start="url(#dot)" marker-end="url(#arrow)"/>
+
+  <!-- Top card -->
+  <rect x="316" y="104" width="160" height="56" rx="14" fill="#fff1f2" stroke="#fecdd3" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <text x="396" y="131" font-size="13" font-weight="600" fill="#9f1239" text-anchor="middle">Token 效率</text>
+  <text x="396" y="149" font-size="10.5" fill="#64748b" text-anchor="middle">callTool 返回值</text>
+
+  <!-- Center card -->
+  <rect x="286" y="214" width="220" height="64" rx="14" fill="#fffbeb" stroke="#fde68a" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <text x="396" y="241" font-size="12.5" font-weight="600" fill="#92400e" text-anchor="middle">MCP 协议内部</text>
+  <text x="396" y="259" font-size="11" fill="#92400e" text-anchor="middle">无法同时满足三者</text>
+
+  <!-- Left bottom card -->
+  <rect x="80" y="316" width="190" height="56" rx="14" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <text x="175" y="343" font-size="13" font-weight="600" fill="#3730a3" text-anchor="middle">服务端复杂度</text>
+  <text x="175" y="361" font-size="10.5" fill="#64748b" text-anchor="middle">拆精细接口 → 重写 GraphQL</text>
+
+  <!-- Right bottom card -->
+  <rect x="522" y="316" width="190" height="56" rx="14" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <text x="617" y="343" font-size="13" font-weight="600" fill="#065f46" text-anchor="middle">客户端易用性</text>
+  <text x="617" y="361" font-size="10.5" fill="#64748b" text-anchor="middle">tool 越多 → 选择越难</text>
+
+  <!-- Notes -->
+  <rect x="30" y="438" width="732" height="78" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <text x="48" y="462" font-size="11" fill="#334155" text-anchor="start">· 大而全的接口：简单易用，但 token 爆炸</text>
+  <text x="48" y="482" font-size="11" fill="#334155" text-anchor="start">· 拆精细接口 = 在 MCP server 层重新实现 GraphQL；tool 越多，LLM 选择越难，形成 schema 膨胀恶性循环</text>
+  <text x="48" y="502" font-size="11" fill="#334155" text-anchor="start">· 本质是转移复杂度，而不是消除复杂度</text>
 </svg>

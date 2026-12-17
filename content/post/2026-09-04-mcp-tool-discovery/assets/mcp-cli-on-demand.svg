@@ -1,59 +1,103 @@
-<svg xmlns="http://www.w3.org/2000/svg"
-     width="800"
-     height="450"
-     viewBox="-20 -20 800 450">
+<svg viewBox="0 0 792 560" width="792" height="560" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    text { font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', system-ui, sans-serif; }
+  </style>
+  <rect x="0" y="0" width="792" height="560" fill="#ffffff"/>
   <defs>
-<marker id="connector-arrow-0" markerUnits="userSpaceOnUse" markerWidth="40" markerHeight="40" refX="13.8" refY="0" orient="auto" overflow="visible"><path fill="#e03131" stroke="none" d="M -1.2 0 L 7.5 -5 L 15 0 L 7.5 5 Z"/></marker>
-<marker id="connector-arrow-1" markerUnits="userSpaceOnUse" markerWidth="40" markerHeight="40" refX="13.8" refY="0" orient="auto" overflow="visible"><path fill="#099268" stroke="none" d="M -1.2 0 L 7.5 -5 L 15 0 L 7.5 5 Z"/></marker>
-<marker id="connector-arrow-2" markerUnits="userSpaceOnUse" markerWidth="40" markerHeight="40" refX="13.8" refY="0" orient="auto" overflow="visible"><path fill="#1e1e1e" stroke="none" d="M -1.2 0 L 7.5 -5 L 15 0 L 7.5 5 Z"/></marker>
-<marker id="connector-arrow-3" markerUnits="userSpaceOnUse" markerWidth="40" markerHeight="40" refX="13.8" refY="0" orient="auto" overflow="visible"><path fill="#1e1e1e" stroke="none" d="M -1.2 0 L 7.5 -5 L 15 0 L 7.5 5 Z"/></marker>
+    <filter id="card-shadow" x="-12%" y="-15%" width="124%" height="145%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.06"/>
+    </filter>
+    <marker id="dot-indigo" markerWidth="7" markerHeight="7" refX="3.5" refY="3.5" orient="auto" markerUnits="userSpaceOnUse">
+      <circle cx="3.5" cy="3.5" r="2.5" fill="#4f46e5"/>
+    </marker>
+    <marker id="arrow-indigo" markerWidth="10" markerHeight="10" refX="3" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1,1.5 L9,5 L1,8.5 L3,5 z" fill="#4f46e5"/>
+    </marker>
+    <marker id="dot-emerald" markerWidth="7" markerHeight="7" refX="3.5" refY="3.5" orient="auto" markerUnits="userSpaceOnUse">
+      <circle cx="3.5" cy="3.5" r="2.5" fill="#059669"/>
+    </marker>
+    <marker id="arrow-emerald" markerWidth="10" markerHeight="10" refX="3" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1,1.5 L9,5 L1,8.5 L3,5 z" fill="#059669"/>
+    </marker>
+    <marker id="dot-amber" markerWidth="7" markerHeight="7" refX="3.5" refY="3.5" orient="auto" markerUnits="userSpaceOnUse">
+      <circle cx="3.5" cy="3.5" r="2.5" fill="#d97706"/>
+    </marker>
+    <marker id="arrow-amber" markerWidth="10" markerHeight="10" refX="3" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1,1.5 L9,5 L1,8.5 L3,5 z" fill="#d97706"/>
+    </marker>
   </defs>
-<g id="o1:1" transform="translate(0, 0)"><rect x="0" y="0" width="760" height="410" fill="#fffce8" stroke="none" stroke-width="0" rx="0" ry="0"/></g>
-<g id="a1:1" transform="translate(204, 12.823)"><text font-size="18" font-family="Noto Sans SC" font-weight="bold" fill="#1e1e1e" text-anchor="middle" dominant-baseline="alphabetic" x="176"><tspan x="176" y="21.177"><tspan x="28.345" text-anchor="start">mcp-cli: 按需加载 + Response Pipe</tspan></tspan></text></g>
-<g id="o1:2" transform="translate(25, 55)"><rect x="0" y="0" width="180" height="310" fill="#d0bfff" stroke="#1e1e1e" stroke-width="2" rx="8" ry="8"/></g>
-<g id="a1:2" transform="translate(81.5, 62.7055)"><text font-size="13" font-family="Noto Sans SC" font-weight="bold" fill="#1e1e1e" text-anchor="middle" dominant-baseline="alphabetic" x="33.5"><tspan x="33.5" y="15.295"><tspan x="7.11" text-anchor="start">AI Agent</tspan></tspan></text></g>
-<g id="o1:3" transform="translate(40, 92)"><rect x="0" y="0" width="150" height="39" fill="#fff3bf" stroke="#1e1e1e" stroke-width="2" rx="6" ry="6"/></g>
-<g id="a1:3" transform="translate(77, 97.0585)"><text font-size="11" font-family="Noto Sans SC" font-weight="normal" fill="#1e1e1e" text-anchor="middle" dominant-baseline="alphabetic" x="38"><tspan x="38" y="12.942"><tspan x="-1.32" text-anchor="start">System Prompt</tspan></tspan></text></g>
-<g id="a1:4" transform="translate(62.5, 112.235)"><text font-size="10" font-family="Noto Sans SC" font-weight="normal" fill="#1e1e1e" text-anchor="middle" dominant-baseline="alphabetic" x="52.5"><tspan x="52.5" y="11.765"><tspan x="-0.335" text-anchor="start">mcp-cli 用法 (~200 tok)</tspan></tspan></text></g>
-<g id="o1:4" transform="translate(40, 141)"><rect x="0" y="0" width="150" height="33" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="2" rx="6" ry="6"/></g>
-<g id="a1:5" transform="translate(64, 149.0585)"><text font-size="11" font-family="Noto Sans SC" font-weight="normal" fill="#1e1e1e" text-anchor="middle" dominant-baseline="alphabetic" x="51"><tspan x="51" y="12.942"><tspan x="1.485" text-anchor="start">用户消息 + 对话历史</tspan></tspan></text></g>
-<g id="o1:5" transform="translate(40, 184)"><rect x="0" y="0" width="150" height="33" fill="#d0bfff" stroke="#1e1e1e" stroke-width="2" rx="6" ry="6"/></g>
-<g id="a1:6" transform="translate(66, 192.0585)"><text font-size="11" font-family="Noto Sans SC" font-weight="normal" fill="#1e1e1e" text-anchor="middle" dominant-baseline="alphabetic" x="49"><tspan x="49" y="12.942"><tspan x="2.35" text-anchor="start">LLM: 需要 Server A</tspan></tspan></text></g>
-<g id="o1:6" transform="translate(40, 227)"><rect x="0" y="0" width="150" height="33" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="2" rx="6" ry="6"/></g>
-<g id="a1:7" transform="translate(52, 235.0585)"><text font-size="11" font-family="Noto Sans SC" font-weight="normal" fill="#1e1e1e" text-anchor="middle" dominant-baseline="alphabetic" x="63"><tspan x="63" y="12.942"><tspan x="0.755" text-anchor="start">Server A: 5 tool schemas</tspan></tspan></text></g>
-<g id="o1:7" transform="translate(40, 270)"><rect x="0" y="0" width="150" height="33" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="2" rx="6" ry="6"/></g>
-<g id="a1:8" transform="translate(59.5, 278.0585)"><text font-size="11" font-family="Noto Sans SC" font-weight="normal" fill="#1e1e1e" text-anchor="middle" dominant-baseline="alphabetic" x="55.5"><tspan x="55.5" y="12.942"><tspan x="1.05" text-anchor="start">裁剪后结果 (精确信息)</tspan></tspan></text></g>
-<g id="o1:8" transform="translate(40, 313)"><rect x="0" y="0" width="150" height="33" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-dasharray="10 6" rx="6" ry="6"/></g>
-<g id="a1:9" transform="translate(71, 321.0585)"><text font-size="11" font-family="Noto Sans SC" font-weight="normal" fill="#1e1e1e" text-anchor="middle" dominant-baseline="alphabetic" x="44"><tspan x="44" y="12.942"><tspan x="0" text-anchor="start">充裕的上下文空间</tspan></tspan></text></g>
-<g id="o1:9" transform="translate(270, 100)"><rect x="0" y="0" width="140" height="220" fill="#ffd8a8" stroke="#1e1e1e" stroke-width="2" rx="8" ry="8"/></g>
-<g id="a1:10" transform="translate(312.5, 108.7055)"><text font-size="13" font-family="Noto Sans SC" font-weight="bold" fill="#1e1e1e" text-anchor="middle" dominant-baseline="alphabetic" x="27.5"><tspan x="27.5" y="15.295"><tspan x="3.75" text-anchor="start">mcp-cli</tspan></tspan></text></g>
-<g id="o1:10" transform="translate(284, 138)"><rect x="0" y="0" width="112" height="33" fill="#fff3bf" stroke="#1e1e1e" stroke-width="1.5" rx="5" ry="5"/></g>
-<g id="a1:11" transform="translate(316, 146.0585)"><text font-size="11" font-family="Noto Sans SC" font-weight="normal" fill="#1e1e1e" text-anchor="middle" dominant-baseline="alphabetic" x="24"><tspan x="24" y="12.942"><tspan x="0.915" text-anchor="start">tools -s A</tspan></tspan></text></g>
-<g id="o1:11" transform="translate(284, 181)"><rect x="0" y="0" width="112" height="33" fill="#fff3bf" stroke="#1e1e1e" stroke-width="1.5" rx="5" ry="5"/></g>
-<g id="a1:12" transform="translate(309, 189.0585)"><text font-size="11" font-family="Noto Sans SC" font-weight="normal" fill="#1e1e1e" text-anchor="middle" dominant-baseline="alphabetic" x="31"><tspan x="31" y="12.942"><tspan x="0.295" text-anchor="start">call -s A tool</tspan></tspan></text></g>
-<g id="o1:12" transform="translate(284, 224)"><rect x="0" y="0" width="112" height="33" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5" rx="5" ry="5"/></g>
-<g id="a1:13" transform="translate(314.5, 232.0585)"><text font-size="11" font-family="Noto Sans SC" font-weight="normal" fill="#1e1e1e" text-anchor="middle" dominant-baseline="alphabetic" x="25.5"><tspan x="25.5" y="12.942"><tspan x="0.44" text-anchor="start">| jq / head</tspan></tspan></text></g>
-<g id="a1:14" transform="translate(306, 268.235)"><text font-size="10" font-family="Noto Sans SC" font-weight="normal" fill="#1e1e1e" text-anchor="middle" dominant-baseline="alphabetic" x="34"><tspan x="34" y="11.765"><tspan x="0.805" text-anchor="start">12h TTL cache</tspan></tspan></text></g>
-<g id="o1:13" transform="translate(294, 286)"><rect x="0" y="0" width="92" height="22" fill="#fffce8" stroke="#1e1e1e" stroke-width="1" rx="4" ry="4"/></g>
-<g id="a1:15" transform="translate(305.5, 290.4115)"><text font-size="9" font-family="Noto Sans SC" font-weight="normal" fill="#1e1e1e" text-anchor="middle" dominant-baseline="alphabetic" x="34.5"><tspan x="34.5" y="10.589"><tspan x="-2.5" text-anchor="start">~/.mcp-cli/cache/</tspan></tspan></text></g>
-<g id="o1:14" transform="translate(475, 100)"><rect x="0" y="0" width="260" height="220" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-dasharray="10 6" rx="8" ry="8"/></g>
-<g id="a1:16" transform="translate(485, 102.0585)"><text font-size="11" font-family="Noto Sans SC" font-weight="normal" fill="#1e1e1e" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="12.942"><tspan x="0" text-anchor="start">MCP Servers</tspan></tspan></text></g>
-<g id="o1:15" transform="translate(495, 130)"><rect x="0" y="0" width="110" height="39" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="2" rx="6" ry="6"/></g>
-<g id="a1:17" transform="translate(516.5, 138.7055)"><text font-size="13" font-family="Noto Sans SC" font-weight="bold" fill="#1e1e1e" text-anchor="middle" dominant-baseline="alphabetic" x="33.5"><tspan x="33.5" y="15.295"><tspan x="6.8" text-anchor="start">Server A</tspan></tspan></text></g>
-<g id="o1:16" transform="translate(615, 130)" fill-opacity="0.5" stroke-opacity="0.5"><rect x="0" y="0" width="100" height="39" fill="#fffce8" stroke="#1e1e1e" stroke-width="1" rx="6" ry="6"/></g>
-<g id="a1:18" transform="translate(639, 138.7055)"><text font-size="13" font-family="Noto Sans SC" font-weight="normal" fill="#1e1e1e" text-anchor="middle" dominant-baseline="alphabetic" x="26" opacity="0.4"><tspan x="26" y="15.295"><tspan x="0.605" text-anchor="start">Server B</tspan></tspan></text></g>
-<g id="o1:17" transform="translate(495, 185)" fill-opacity="0.5" stroke-opacity="0.5"><rect x="0" y="0" width="110" height="39" fill="#fffce8" stroke="#1e1e1e" stroke-width="1" rx="6" ry="6"/></g>
-<g id="a1:19" transform="translate(523.5, 193.7055)"><text font-size="13" font-family="Noto Sans SC" font-weight="normal" fill="#1e1e1e" text-anchor="middle" dominant-baseline="alphabetic" x="26.5" opacity="0.4"><tspan x="26.5" y="15.295"><tspan x="1.23" text-anchor="start">Server C</tspan></tspan></text></g>
-<g id="o1:18" transform="translate(615, 185)" fill-opacity="0.5" stroke-opacity="0.5"><rect x="0" y="0" width="100" height="39" fill="#fffce8" stroke="#1e1e1e" stroke-width="1" rx="6" ry="6"/></g>
-<g id="a1:20" transform="translate(638.5, 193.7055)"><text font-size="13" font-family="Noto Sans SC" font-weight="normal" fill="#1e1e1e" text-anchor="middle" dominant-baseline="alphabetic" x="26.5" opacity="0.4"><tspan x="26.5" y="15.295"><tspan x="0.905" text-anchor="start">Server D</tspan></tspan></text></g>
-<g id="a1:21" transform="translate(562, 245.0585)"><text font-size="11" font-family="Noto Sans SC" font-weight="normal" fill="#1e1e1e" text-anchor="middle" dominant-baseline="alphabetic" x="43"><tspan x="43" y="12.942"><tspan x="1.42" text-anchor="start">... 未连接, 零开销</tspan></tspan></text></g>
-<g id="a1:22" transform="translate(556.5, 264.235)"><text font-size="10" font-family="Noto Sans SC" font-weight="normal" fill="#1e1e1e" text-anchor="middle" dominant-baseline="alphabetic" x="48.5"><tspan x="48.5" y="11.765"><tspan x="1.97" text-anchor="start">仅 Server A 按需连接</tspan></tspan></text></g>
-<g id="c1:1" transform="translate(210, 155)"><path fill="none" stroke="#e03131" stroke-width="2" stroke-linecap="butt" stroke-linejoin="round" marker-end="url(#connector-arrow-0)" stroke-dasharray="0 0 50.55060217278468 13.8" d="M 0 45 L 46 0"/></g>
-<g id="a1:23" transform="translate(226, 156.235)"><text font-size="10" font-family="Noto Sans SC" font-weight="normal" fill="#1e1e1e" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="11.765"><tspan x="0" text-anchor="start">discover</tspan></tspan></text></g>
-<g id="c1:2" transform="translate(210, 240)"><path fill="none" stroke="#099268" stroke-width="2" stroke-linecap="butt" stroke-linejoin="round" marker-end="url(#connector-arrow-1)" stroke-dasharray="0 0 51.253823869162375 13.8" d="M 0 46 L 46 0"/></g>
-<g id="a1:24" transform="translate(220, 258.235)"><text font-size="10" font-family="Noto Sans SC" font-weight="normal" fill="#1e1e1e" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="11.765"><tspan x="0" text-anchor="start">call | jq</tspan></tspan></text></g>
-<g id="c1:3" transform="translate(415, 150)"><path fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="butt" stroke-linejoin="round" marker-end="url(#connector-arrow-2)" stroke-dasharray="0 0 52.38912297349165 13.8" d="M 0 5 L 66 0"/></g>
-<g id="c1:4" transform="translate(415, 198)"><path fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="butt" stroke-linejoin="round" marker-end="url(#connector-arrow-3)" stroke-dasharray="0 0 52.23029607687671 13.8" d="M 0 0 L 66 2"/></g>
-<g id="o1:19" transform="translate(90, 380)"><rect x="0" y="0" width="580" height="28" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5" rx="6" ry="6"/></g>
-<g id="a1:25" transform="translate(156, 386.0585)"><text font-size="11" font-family="Noto Sans SC" font-weight="bold" fill="#1e1e1e" text-anchor="middle" dominant-baseline="alphabetic" x="224"><tspan x="224" y="12.942"><tspan x="38.89" text-anchor="start">基础开销 ~200 tokens | 按需增量 ~1,200 tokens | shell pipe 精确裁剪响应</tspan></tspan></text></g>
+
+  <text x="30" y="42" font-size="16" font-weight="700" fill="#0f172a" text-anchor="start">mcp-cli：按需加载 + Response Pipe</text>
+  <text x="30" y="61" font-size="11.5" fill="#64748b" text-anchor="start">基础开销 ~200 tokens · 按需增量 ~1,200 tokens · shell pipe 精确裁剪响应</text>
+
+  <!-- AI Agent -->
+  <rect x="30" y="84" width="206" height="376" rx="20" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="48" y="109" font-size="12" font-weight="600" fill="#334155" text-anchor="start">AI Agent</text>
+
+  <rect x="44" y="124" width="178" height="54" rx="14" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <text x="58" y="148" font-size="12.5" font-weight="600" fill="#3730a3" text-anchor="start">System Prompt</text>
+  <text x="58" y="165" font-size="10.5" fill="#64748b" text-anchor="start">mcp-cli 用法（~200 tok）</text>
+
+  <rect x="44" y="194" width="178" height="42" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <text x="58" y="219" font-size="11.5" font-weight="500" fill="#334155" text-anchor="start">用户消息 + 对话历史</text>
+
+  <rect x="44" y="252" width="178" height="42" rx="14" fill="#fffbeb" stroke="#fde68a" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <text x="58" y="278" font-size="11" font-weight="500" fill="#92400e" text-anchor="start">LLM 判定：需要 Server A</text>
+
+  <rect x="44" y="310" width="178" height="42" rx="14" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <text x="58" y="336" font-size="11" font-weight="500" fill="#3730a3" text-anchor="start">Server A · 5 tool schemas</text>
+
+  <rect x="44" y="368" width="178" height="42" rx="14" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <text x="58" y="394" font-size="11.5" font-weight="500" fill="#065f46" text-anchor="start">裁剪后结果（精确信息）</text>
+
+  <text x="133" y="438" font-size="11" fill="#64748b" text-anchor="middle">充裕的上下文空间</text>
+
+  <!-- mcp-cli -->
+  <rect x="300" y="84" width="172" height="280" rx="20" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="318" y="109" font-size="12" font-weight="600" fill="#334155" text-anchor="start">mcp-cli</text>
+
+  <rect x="314" y="124" width="144" height="42" rx="14" fill="#fffbeb" stroke="#fde68a" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <text x="386" y="149" font-size="11" font-weight="500" fill="#92400e" text-anchor="middle">tools -s A</text>
+  <rect x="314" y="180" width="144" height="42" rx="14" fill="#fffbeb" stroke="#fde68a" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <text x="386" y="205" font-size="11" font-weight="500" fill="#92400e" text-anchor="middle">call -s A tool</text>
+  <rect x="314" y="236" width="144" height="42" rx="14" fill="#fffbeb" stroke="#fde68a" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <text x="386" y="261" font-size="11" font-weight="500" fill="#92400e" text-anchor="middle">| jq / head</text>
+  <rect x="314" y="294" width="144" height="52" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <text x="386" y="315" font-size="11" font-weight="600" fill="#334155" text-anchor="middle">12h TTL cache</text>
+  <text x="386" y="332" font-size="9" fill="#64748b" text-anchor="middle">~/.mcp-cli/cache/</text>
+
+  <!-- MCP Servers -->
+  <rect x="536" y="84" width="226" height="240" rx="20" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="554" y="109" font-size="12" font-weight="600" fill="#334155" text-anchor="start">MCP Servers</text>
+
+  <rect x="550" y="124" width="92" height="48" rx="14" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <text x="596" y="152" font-size="12" font-weight="600" fill="#3730a3" text-anchor="middle">Server A</text>
+  <rect x="656" y="124" width="92" height="48" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <text x="702" y="152" font-size="12" font-weight="500" fill="#64748b" text-anchor="middle">Server B</text>
+  <rect x="550" y="186" width="92" height="48" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <text x="596" y="214" font-size="12" font-weight="500" fill="#64748b" text-anchor="middle">Server C</text>
+  <rect x="656" y="186" width="92" height="48" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <text x="702" y="214" font-size="12" font-weight="500" fill="#64748b" text-anchor="middle">Server D</text>
+
+  <text x="649" y="266" font-size="10" fill="#64748b" text-anchor="middle">Server B/C/D 未连接，零开销</text>
+  <text x="649" y="284" font-size="10.5" fill="#4f46e5" text-anchor="middle">仅 Server A 按需连接</text>
+
+  <!-- Connectors -->
+  <path d="M241,155 L289,155" fill="none" stroke="#4f46e5" stroke-width="1.8" marker-start="url(#dot-indigo)" marker-end="url(#arrow-indigo)"/>
+  <g data-role="edge-label">
+    <rect x="238" y="145" width="54" height="20" rx="10" fill="#ffffff" stroke="#c7d2fe" stroke-width="1"/>
+    <text x="265" y="158.5" font-size="9.5" font-weight="500" fill="#3730a3" text-anchor="middle">discover</text>
+  </g>
+
+  <path d="M241,251 L289,251" fill="none" stroke="#059669" stroke-width="1.8" marker-start="url(#dot-emerald)" marker-end="url(#arrow-emerald)"/>
+  <g data-role="edge-label">
+    <rect x="238.5" y="241" width="53" height="20" rx="10" fill="#ffffff" stroke="#a7f3d0" stroke-width="1"/>
+    <text x="265" y="254.5" font-size="9" font-weight="500" fill="#065f46" text-anchor="middle">call | jq</text>
+  </g>
+
+  <path d="M477,148 L525,148" fill="none" stroke="#d97706" stroke-width="1.8" marker-start="url(#dot-amber)" marker-end="url(#arrow-amber)"/>
+
+  <!-- Summary banner -->
+  <rect x="30" y="486" width="732" height="44" rx="14" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1.2"/>
+  <text x="396" y="512" font-size="11" font-weight="600" fill="#3730a3" text-anchor="middle">基础开销 ~200 tokens ｜ 按需增量 ~1,200 tokens ｜ shell pipe 精确裁剪响应</text>
 </svg>

@@ -1,48 +1,77 @@
-<svg xmlns="http://www.w3.org/2000/svg"
-     width="800"
-     height="440"
-     viewBox="-20 -20 800 440">
+<svg viewBox="0 0 792 478" width="792" height="478" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    text { font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', system-ui, sans-serif; }
+  </style>
+  <rect x="0" y="0" width="792" height="478" fill="#ffffff"/>
   <defs>
-<marker id="connector-arrow-0" markerUnits="userSpaceOnUse" markerWidth="40" markerHeight="40" refX="13.8" refY="0" orient="auto" overflow="visible"><path fill="#1e1e1e" stroke="none" d="M -1.2 0 L 7.5 -5 L 15 0 L 7.5 5 Z"/></marker>
-<marker id="connector-arrow-1" markerUnits="userSpaceOnUse" markerWidth="40" markerHeight="40" refX="13.8" refY="0" orient="auto" overflow="visible"><path fill="#1e1e1e" stroke="none" d="M -1.2 0 L 7.5 -5 L 15 0 L 7.5 5 Z"/></marker>
-<marker id="connector-arrow-2" markerUnits="userSpaceOnUse" markerWidth="40" markerHeight="40" refX="13.8" refY="0" orient="auto" overflow="visible"><path fill="#1e1e1e" stroke="none" d="M -1.2 0 L 7.5 -5 L 15 0 L 7.5 5 Z"/></marker>
+    <filter id="card-shadow" x="-12%" y="-15%" width="124%" height="145%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.06"/>
+    </filter>
+    <marker id="dot-indigo" markerWidth="7" markerHeight="7" refX="3.5" refY="3.5" orient="auto" markerUnits="userSpaceOnUse">
+      <circle cx="3.5" cy="3.5" r="2.5" fill="#4f46e5"/>
+    </marker>
+    <marker id="arrow-indigo" markerWidth="10" markerHeight="10" refX="3" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1,1.5 L9,5 L1,8.5 L3,5 z" fill="#4f46e5"/>
+    </marker>
+    <marker id="dot-rose" markerWidth="7" markerHeight="7" refX="3.5" refY="3.5" orient="auto" markerUnits="userSpaceOnUse">
+      <circle cx="3.5" cy="3.5" r="2.5" fill="#e11d48"/>
+    </marker>
+    <marker id="arrow-rose" markerWidth="10" markerHeight="10" refX="3" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1,1.5 L9,5 L1,8.5 L3,5 z" fill="#e11d48"/>
+    </marker>
   </defs>
-<g id="o1:1" transform="translate(0, 0)"><rect x="0" y="0" width="760" height="400" fill="#fffce8" stroke="none" stroke-width="0" rx="0" ry="0"/></g>
-<g id="a1:1" transform="translate(200.5, 12.823)"><text font-size="18" font-family="Noto Sans SC" font-weight="bold" fill="#1e1e1e" text-anchor="middle" dominant-baseline="alphabetic" x="179.5"><tspan x="179.5" y="21.177"><tspan x="29.33" text-anchor="start">Eager Schema Loading: 上下文膨胀</tspan></tspan></text></g>
-<g id="o1:2" transform="translate(25, 55)"><rect x="0" y="0" width="190" height="210" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-dasharray="10 6" rx="8" ry="8"/></g>
-<g id="a1:2" transform="translate(35, 57.0585)"><text font-size="11" font-family="Noto Sans SC" font-weight="normal" fill="#1e1e1e" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="12.942"><tspan x="0" text-anchor="start">MCP Servers</tspan></tspan></text></g>
-<g id="o1:3" transform="translate(42, 84)"><rect x="0" y="0" width="156" height="39" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="2" rx="6" ry="6"/></g>
-<g id="a1:3" transform="translate(50, 92.7055)"><text font-size="13" font-family="Noto Sans SC" font-weight="bold" fill="#1e1e1e" text-anchor="middle" dominant-baseline="alphabetic" x="70"><tspan x="70" y="15.295"><tspan x="11.745" text-anchor="start">Server A (15 tools)</tspan></tspan></text></g>
-<g id="o1:4" transform="translate(42, 133)"><rect x="0" y="0" width="156" height="39" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="2" rx="6" ry="6"/></g>
-<g id="a1:4" transform="translate(50, 141.7055)"><text font-size="13" font-family="Noto Sans SC" font-weight="bold" fill="#1e1e1e" text-anchor="middle" dominant-baseline="alphabetic" x="70"><tspan x="70" y="15.295"><tspan x="11.485" text-anchor="start">Server B (20 tools)</tspan></tspan></text></g>
-<g id="o1:5" transform="translate(42, 182)"><rect x="0" y="0" width="156" height="39" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="2" rx="6" ry="6"/></g>
-<g id="a1:5" transform="translate(50, 190.7055)"><text font-size="13" font-family="Noto Sans SC" font-weight="bold" fill="#1e1e1e" text-anchor="middle" dominant-baseline="alphabetic" x="70"><tspan x="70" y="15.295"><tspan x="11.645" text-anchor="start">Server C (25 tools)</tspan></tspan></text></g>
-<g id="a1:6" transform="translate(85, 235.0585)"><text font-size="11" font-family="Noto Sans SC" font-weight="normal" fill="#1e1e1e" text-anchor="middle" dominant-baseline="alphabetic" x="35"><tspan x="35" y="12.942"><tspan x="1.51" text-anchor="start">... x N servers</tspan></tspan></text></g>
-<g id="c1:1" transform="translate(203, 103)"><path fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="butt" stroke-linejoin="round" marker-end="url(#connector-arrow-0)" stroke-dasharray="0 0 69.58091734610615 13.8" d="M 0 0 C 32 0 37 49 63 49"/></g>
-<g id="c1:2" transform="translate(203, 152)"><path fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="butt" stroke-linejoin="round" marker-end="url(#connector-arrow-1)" stroke-dasharray="0 0 49.2 13.8" d="M 0 0 L 63 0"/></g>
-<g id="c1:3" transform="translate(203, 152)"><path fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="butt" stroke-linejoin="round" marker-end="url(#connector-arrow-2)" stroke-dasharray="0 0 69.58091734610615 13.8" d="M 0 49 C 32 49 37 0 63 0"/></g>
-<g id="a1:7" transform="translate(231.235, 144.5) rotate(-90)"><text font-size="10" font-family="Noto Sans SC" font-weight="normal" fill="#1e1e1e" text-anchor="middle" dominant-baseline="alphabetic" x="18.5"><tspan x="18.5" y="11.765"><tspan x="-2" text-anchor="start">tools/list</tspan></tspan></text></g>
-<g id="o1:6" transform="translate(280, 55)"><rect x="0" y="0" width="220" height="270" fill="#ffc9c9" stroke="#1e1e1e" stroke-width="2" rx="8" ry="8"/></g>
-<g id="a1:8" transform="translate(311.5, 62.7055)"><text font-size="13" font-family="Noto Sans SC" font-weight="bold" fill="#1e1e1e" text-anchor="middle" dominant-baseline="alphabetic" x="78.5"><tspan x="78.5" y="15.295"><tspan x="11.61" text-anchor="start">LLM Context Window</tspan></tspan></text></g>
-<g id="o1:7" transform="translate(296, 92)"><rect x="0" y="0" width="188" height="30" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="1.5" rx="5" ry="5"/></g>
-<g id="a1:9" transform="translate(324, 99.0585)"><text font-size="11" font-family="Noto Sans SC" font-weight="normal" fill="#1e1e1e" text-anchor="middle" dominant-baseline="alphabetic" x="66"><tspan x="66" y="12.942"><tspan x="0.705" text-anchor="start">Server A: 15 tool schemas</tspan></tspan></text></g>
-<g id="o1:8" transform="translate(296, 128)"><rect x="0" y="0" width="188" height="30" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="1.5" rx="5" ry="5"/></g>
-<g id="a1:10" transform="translate(324, 135.0585)"><text font-size="11" font-family="Noto Sans SC" font-weight="normal" fill="#1e1e1e" text-anchor="middle" dominant-baseline="alphabetic" x="66"><tspan x="66" y="12.942"><tspan x="0.435" text-anchor="start">Server B: 20 tool schemas</tspan></tspan></text></g>
-<g id="o1:9" transform="translate(296, 164)"><rect x="0" y="0" width="188" height="30" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="1.5" rx="5" ry="5"/></g>
-<g id="a1:11" transform="translate(323.5, 171.0585)"><text font-size="11" font-family="Noto Sans SC" font-weight="normal" fill="#1e1e1e" text-anchor="middle" dominant-baseline="alphabetic" x="66.5"><tspan x="66.5" y="12.942"><tspan x="1.04" text-anchor="start">Server C: 25 tool schemas</tspan></tspan></text></g>
-<g id="o1:10" transform="translate(296, 200)" fill-opacity="0.6" stroke-opacity="0.6"><rect x="0" y="0" width="188" height="22" fill="#fff3bf" stroke="#1e1e1e" stroke-width="1" rx="5" ry="5"/></g>
-<g id="a1:12" transform="translate(342.5, 204.235)"><text font-size="10" font-family="Noto Sans SC" font-weight="normal" fill="#1e1e1e" text-anchor="middle" dominant-baseline="alphabetic" x="47.5"><tspan x="47.5" y="11.765"><tspan x="0.2" text-anchor="start">... 更多 tool schemas</tspan></tspan></text></g>
-<g id="c1:4" transform="translate(296, 230)"><path fill="none" stroke="#1e1e1e" stroke-width="1" stroke-dasharray="6 4" d="M 0 0 L 188 0"/></g>
-<g id="o1:11" transform="translate(296, 238)"><rect x="0" y="0" width="188" height="30" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5" rx="5" ry="5"/></g>
-<g id="a1:13" transform="translate(368, 245.0585)"><text font-size="11" font-family="Noto Sans SC" font-weight="normal" fill="#1e1e1e" text-anchor="middle" dominant-baseline="alphabetic" x="22"><tspan x="22" y="12.942"><tspan x="0" text-anchor="start">用户消息</tspan></tspan></text></g>
-<g id="o1:12" transform="translate(296, 274)" fill-opacity="0.5" stroke-opacity="0.5"><rect x="0" y="0" width="188" height="30" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1" rx="5" ry="5"/></g>
-<g id="a1:14" transform="translate(345.5, 281.0585)"><text font-size="11" font-family="Noto Sans SC" font-weight="normal" fill="#1e1e1e" text-anchor="middle" dominant-baseline="alphabetic" x="44.5"><tspan x="44.5" y="12.942"><tspan x="1.05" text-anchor="start">对话历史 (被压缩)</tspan></tspan></text></g>
-<g id="c1:5" transform="translate(508, 92)"><path fill="none" stroke="#e03131" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 0 0 L 12 0 L 12 128 L 0 128"/></g>
-<g id="a1:15" transform="translate(530, 135.0585)"><text font-size="11" font-family="Noto Sans SC" font-weight="bold" fill="#1e1e1e" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="12.942"><tspan x="0" text-anchor="start">~50K-70K tokens</tspan></tspan></text></g>
-<g id="a1:16" transform="translate(530, 152.235)"><text font-size="10" font-family="Noto Sans SC" font-weight="normal" fill="#1e1e1e" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="11.765"><tspan x="0" text-anchor="start">每轮重复携带</tspan></tspan></text></g>
-<g id="c1:6" transform="translate(508, 238)"><path fill="none" stroke="#099268" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 0 0 L 12 0 L 12 66 L 0 66"/></g>
-<g id="a1:17" transform="translate(530, 255.0585)"><text font-size="11" font-family="Noto Sans SC" font-weight="bold" fill="#1e1e1e" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="12.942"><tspan x="0" text-anchor="start">有效信息空间</tspan></tspan></text></g>
-<g id="a1:18" transform="translate(530, 272.235)"><text font-size="10" font-family="Noto Sans SC" font-weight="normal" fill="#1e1e1e" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="11.765"><tspan x="0" text-anchor="start">被大幅挤压</tspan></tspan></text></g>
-<g id="o1:13" transform="translate(100, 348)"><rect x="0" y="0" width="560" height="34" fill="#ffc9c9" stroke="#1e1e1e" stroke-width="1.5" rx="6" ry="6"/></g>
-<g id="a1:19" transform="translate(119, 357.0585)"><text font-size="11" font-family="Noto Sans SC" font-weight="bold" fill="#1e1e1e" text-anchor="middle" dominant-baseline="alphabetic" x="261"><tspan x="261" y="12.942"><tspan x="44.98" text-anchor="start">100 个 tool 的 schema 占据上下文 50K-70K tokens, 10 轮对话累计消耗 ~600K tokens</tspan></tspan></text></g>
+
+  <text x="30" y="42" font-size="16" font-weight="700" fill="#0f172a" text-anchor="start">Eager Schema Loading：上下文膨胀</text>
+  <text x="30" y="61" font-size="11.5" fill="#64748b" text-anchor="start">启动时连接全部 server、拉取全量 schema，每一轮推理重复携带</text>
+
+  <!-- MCP Servers -->
+  <rect x="30" y="84" width="170" height="230" rx="20" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="48" y="109" font-size="12" font-weight="600" fill="#334155" text-anchor="start">MCP Servers</text>
+
+  <rect x="44" y="124" width="142" height="44" rx="14" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <text x="115" y="150" font-size="12" font-weight="600" fill="#3730a3" text-anchor="middle">Server A (15 tools)</text>
+  <rect x="44" y="178" width="142" height="44" rx="14" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <text x="115" y="204" font-size="12" font-weight="600" fill="#3730a3" text-anchor="middle">Server B (20 tools)</text>
+  <rect x="44" y="232" width="142" height="44" rx="14" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <text x="115" y="258" font-size="12" font-weight="600" fill="#3730a3" text-anchor="middle">Server C (25 tools)</text>
+  <text x="115" y="300" font-size="10.5" fill="#64748b" text-anchor="middle">... × N servers</text>
+
+  <!-- LLM Context Window -->
+  <rect x="234" y="84" width="264" height="284" rx="20" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="252" y="109" font-size="12" font-weight="600" fill="#334155" text-anchor="start">LLM Context Window</text>
+
+  <rect x="248" y="122" width="236" height="232" rx="14" fill="#fff1f2" stroke="#fecdd3" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <rect x="260" y="136" width="212" height="26" rx="8" fill="#ffffff" stroke="#fecdd3" stroke-width="1"/>
+  <text x="272" y="153" font-size="10.5" fill="#9f1239" text-anchor="start">Server A · 15 tool schemas</text>
+  <rect x="260" y="172" width="212" height="26" rx="8" fill="#ffffff" stroke="#fecdd3" stroke-width="1"/>
+  <text x="272" y="189" font-size="10.5" fill="#9f1239" text-anchor="start">Server B · 20 tool schemas</text>
+  <rect x="260" y="208" width="212" height="26" rx="8" fill="#ffffff" stroke="#fecdd3" stroke-width="1"/>
+  <text x="272" y="225" font-size="10.5" fill="#9f1239" text-anchor="start">Server C · 25 tool schemas</text>
+  <text x="272" y="252" font-size="10" fill="#9f1239" text-anchor="start">... 更多 tool schemas</text>
+  <rect x="260" y="264" width="212" height="28" rx="8" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1"/>
+  <text x="272" y="282" font-size="10.5" fill="#3730a3" text-anchor="start">用户消息</text>
+  <rect x="260" y="302" width="212" height="28" rx="8" fill="#fffbeb" stroke="#fde68a" stroke-width="1"/>
+  <text x="272" y="320" font-size="10.5" fill="#92400e" text-anchor="start">对话历史（被压缩）</text>
+
+  <!-- Callout cards -->
+  <rect x="532" y="84" width="230" height="64" rx="14" fill="#fff1f2" stroke="#fecdd3" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <text x="548" y="111" font-size="13" font-weight="600" fill="#9f1239" text-anchor="start">~50K-70K tokens</text>
+  <text x="548" y="129" font-size="10.5" fill="#64748b" text-anchor="start">每轮重复携带</text>
+
+  <rect x="532" y="164" width="230" height="64" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <text x="548" y="191" font-size="13" font-weight="600" fill="#0f172a" text-anchor="start">有效信息空间</text>
+  <text x="548" y="209" font-size="10.5" fill="#64748b" text-anchor="start">被大幅挤压</text>
+
+  <rect x="532" y="244" width="230" height="64" rx="14" fill="#fffbeb" stroke="#fde68a" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <text x="548" y="271" font-size="12.5" font-weight="600" fill="#92400e" text-anchor="start">10 轮对话累计</text>
+  <text x="548" y="289" font-size="10.5" fill="#92400e" text-anchor="start">~600K tokens 重复消耗</text>
+
+  <!-- Connectors -->
+  <path d="M205,226 L223,226" fill="none" stroke="#4f46e5" stroke-width="1.8" marker-start="url(#dot-indigo)" marker-end="url(#arrow-indigo)"/>
+  <path d="M503,116 L521,116" fill="none" stroke="#e11d48" stroke-width="1.8" marker-start="url(#dot-rose)" marker-end="url(#arrow-rose)"/>
+  <path d="M503,194 L521,194" fill="none" stroke="#e11d48" stroke-width="1.8" marker-start="url(#dot-rose)" marker-end="url(#arrow-rose)"/>
+
+  <!-- Summary banner -->
+  <rect x="30" y="396" width="732" height="52" rx="14" fill="#fff1f2" stroke="#fecdd3" stroke-width="1.2"/>
+  <text x="396" y="426" font-size="11" font-weight="600" fill="#9f1239" text-anchor="middle">100 个 tool 的 schema 占据 50K-70K tokens，10 轮对话累计消耗 ~600K tokens</text>
 </svg>
