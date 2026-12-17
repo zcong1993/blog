@@ -1,0 +1,78 @@
+<svg viewBox="0 0 792 516" width="792" height="516" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    text { font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', system-ui, sans-serif; }
+  </style>
+  <rect x="0" y="0" width="792" height="516" fill="#ffffff"/>
+  <defs>
+    <filter id="card-shadow" x="-12%" y="-15%" width="124%" height="145%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.06"/>
+    </filter>
+    <marker id="dot-indigo" markerWidth="7" markerHeight="7" refX="3.5" refY="3.5" orient="auto" markerUnits="userSpaceOnUse">
+      <circle cx="3.5" cy="3.5" r="2.5" fill="#4f46e5"/>
+    </marker>
+    <marker id="arrow-indigo" markerWidth="10" markerHeight="10" refX="3" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1,1.5 L9,5 L1,8.5 L3,5 z" fill="#4f46e5"/>
+    </marker>
+    <marker id="dot-amber" markerWidth="7" markerHeight="7" refX="3.5" refY="3.5" orient="auto" markerUnits="userSpaceOnUse">
+      <circle cx="3.5" cy="3.5" r="2.5" fill="#d97706"/>
+    </marker>
+    <marker id="arrow-amber" markerWidth="10" markerHeight="10" refX="3" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1,1.5 L9,5 L1,8.5 L3,5 z" fill="#d97706"/>
+    </marker>
+    <marker id="dot-emerald" markerWidth="7" markerHeight="7" refX="3.5" refY="3.5" orient="auto" markerUnits="userSpaceOnUse">
+      <circle cx="3.5" cy="3.5" r="2.5" fill="#059669"/>
+    </marker>
+    <marker id="arrow-emerald" markerWidth="10" markerHeight="10" refX="3" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1,1.5 L9,5 L1,8.5 L3,5 z" fill="#059669"/>
+    </marker>
+    <marker id="dot" markerWidth="7" markerHeight="7" refX="3.5" refY="3.5" orient="auto" markerUnits="userSpaceOnUse">
+      <circle cx="3.5" cy="3.5" r="2.5" fill="#64748b"/>
+    </marker>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="3" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1,1.5 L9,5 L1,8.5 L3,5 z" fill="#64748b"/>
+    </marker>
+  </defs>
+
+  <text x="30" y="42" font-size="16" font-weight="700" fill="#0f172a" text-anchor="start">交互抽象层级：自然语言 / 工具 GUI / 程序语言</text>
+  <text x="30" y="61" font-size="11.5" fill="#64748b" text-anchor="start">人可以在不同抽象层使用工具，大模型让自然语言成为新的工具界面</text>
+
+  <!-- Role cards -->
+  <rect x="30" y="127" width="92" height="56" rx="14" fill="#f5f3ff" stroke="#ddd6fe" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <text x="76" y="159" font-size="12" font-weight="600" fill="#5b21b6" text-anchor="middle">角色</text>
+  <rect x="30" y="232" width="92" height="56" rx="14" fill="#f5f3ff" stroke="#ddd6fe" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <text x="76" y="264" font-size="12" font-weight="600" fill="#5b21b6" text-anchor="middle">角色</text>
+  <rect x="30" y="337" width="92" height="56" rx="14" fill="#f5f3ff" stroke="#ddd6fe" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <text x="76" y="369" font-size="12" font-weight="600" fill="#5b21b6" text-anchor="middle">角色</text>
+
+  <!-- Middle interface cards (cascade) -->
+  <rect x="450" y="125" width="150" height="60" rx="14" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <text x="525" y="150" font-size="12.5" font-weight="600" fill="#3730a3" text-anchor="middle">编程</text>
+  <text x="525" y="168" font-size="10" fill="#64748b" text-anchor="middle">程序语言</text>
+
+  <rect x="340" y="230" width="150" height="60" rx="14" fill="#fffbeb" stroke="#fde68a" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <text x="415" y="255" font-size="12.5" font-weight="600" fill="#92400e" text-anchor="middle">GUI</text>
+  <text x="415" y="273" font-size="10" fill="#64748b" text-anchor="middle">工具 GUI</text>
+
+  <rect x="230" y="335" width="150" height="60" rx="14" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <text x="305" y="360" font-size="12.5" font-weight="600" fill="#065f46" text-anchor="middle">大模型</text>
+  <text x="305" y="378" font-size="10" fill="#64748b" text-anchor="middle">自然语言</text>
+
+  <!-- Abstract program card -->
+  <rect x="650" y="110" width="112" height="300" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <text x="706" y="250" font-size="13" font-weight="600" fill="#0f172a" text-anchor="middle">抽象程序</text>
+  <text x="706" y="268" font-size="10" fill="#64748b" text-anchor="middle">API / 程序能力</text>
+
+  <!-- Role -> interface arrows -->
+  <path d="M127,155 L439,155" fill="none" stroke="#4f46e5" stroke-width="1.8" marker-start="url(#dot-indigo)" marker-end="url(#arrow-indigo)"/>
+  <path d="M127,260 L329,260" fill="none" stroke="#d97706" stroke-width="1.8" marker-start="url(#dot-amber)" marker-end="url(#arrow-amber)"/>
+  <path d="M127,365 L219,365" fill="none" stroke="#059669" stroke-width="1.8" marker-start="url(#dot-emerald)" marker-end="url(#arrow-emerald)"/>
+
+  <!-- Interface -> abstract program (dotted) -->
+  <path d="M605,155 L639,155" fill="none" stroke="#64748b" stroke-width="1.6" stroke-dasharray="4,4" marker-start="url(#dot)" marker-end="url(#arrow)"/>
+  <path d="M495,260 L639,260" fill="none" stroke="#64748b" stroke-width="1.6" stroke-dasharray="4,4" marker-start="url(#dot)" marker-end="url(#arrow)"/>
+  <path d="M385,365 L639,365" fill="none" stroke="#64748b" stroke-width="1.6" stroke-dasharray="4,4" marker-start="url(#dot)" marker-end="url(#arrow)"/>
+
+  <!-- Summary banner -->
+  <rect x="30" y="438" width="732" height="48" rx="14" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1.2"/>
+  <text x="396" y="467" font-size="11" font-weight="600" fill="#3730a3" text-anchor="middle">传统交互是人适应机器；大模型让机器适配人，自然语言成为新的工具界面</text>
+</svg>

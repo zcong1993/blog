@@ -1,0 +1,62 @@
+<svg viewBox="0 0 792 462" width="792" height="462" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    text { font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', system-ui, sans-serif; }
+  </style>
+  <rect x="0" y="0" width="792" height="462" fill="#ffffff"/>
+  <defs>
+    <filter id="card-shadow" x="-12%" y="-15%" width="124%" height="145%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.06"/>
+    </filter>
+    <marker id="dot-indigo" markerWidth="7" markerHeight="7" refX="3.5" refY="3.5" orient="auto" markerUnits="userSpaceOnUse">
+      <circle cx="3.5" cy="3.5" r="2.5" fill="#4f46e5"/>
+    </marker>
+    <marker id="arrow-indigo" markerWidth="10" markerHeight="10" refX="3" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1,1.5 L9,5 L1,8.5 L3,5 z" fill="#4f46e5"/>
+    </marker>
+    <marker id="dot-amber" markerWidth="7" markerHeight="7" refX="3.5" refY="3.5" orient="auto" markerUnits="userSpaceOnUse">
+      <circle cx="3.5" cy="3.5" r="2.5" fill="#d97706"/>
+    </marker>
+    <marker id="arrow-amber" markerWidth="10" markerHeight="10" refX="3" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1,1.5 L9,5 L1,8.5 L3,5 z" fill="#d97706"/>
+    </marker>
+  </defs>
+
+  <text x="30" y="42" font-size="16" font-weight="700" fill="#0f172a" text-anchor="start">用户为什么重要：任务拆分与输入转换</text>
+  <text x="30" y="61" font-size="11.5" fill="#64748b" text-anchor="start">人按工具的能力边界拆分任务，并把需求转换成 GUI 能接收的输入</text>
+
+  <!-- Role card -->
+  <rect x="30" y="204" width="140" height="64" rx="14" fill="#f5f3ff" stroke="#ddd6fe" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <text x="100" y="232" font-size="12.5" font-weight="600" fill="#5b21b6" text-anchor="middle">角色</text>
+  <text x="100" y="250" font-size="10.5" fill="#64748b" text-anchor="middle">提出任务目标</text>
+
+  <!-- Middle tall card -->
+  <rect x="250" y="124" width="220" height="232" rx="14" fill="#fffbeb" stroke="#fde68a" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <text x="360" y="220" font-size="13" font-weight="600" fill="#92400e" text-anchor="middle">拆分任务</text>
+  <text x="360" y="242" font-size="11.5" fill="#92400e" text-anchor="middle">决策工具 / 功能选择</text>
+  <text x="360" y="262" font-size="10" fill="#64748b" text-anchor="middle">把需求拆成原子化功能</text>
+
+  <!-- Role -> middle -->
+  <path d="M175,236 L239,236" fill="none" stroke="#4f46e5" stroke-width="1.8" marker-start="url(#dot-indigo)" marker-end="url(#arrow-indigo)"/>
+
+  <!-- Fan-out to GUI functions -->
+  <path d="M475,152 L543,152" fill="none" stroke="#d97706" stroke-width="1.8" marker-start="url(#dot-amber)" marker-end="url(#arrow-amber)"/>
+  <path d="M475,236 L543,236" fill="none" stroke="#d97706" stroke-width="1.8" marker-start="url(#dot-amber)" marker-end="url(#arrow-amber)"/>
+  <path d="M475,320 L543,320" fill="none" stroke="#d97706" stroke-width="1.8" marker-start="url(#dot-amber)" marker-end="url(#arrow-amber)"/>
+
+  <g data-role="edge-label">
+    <rect x="484" y="226" width="50" height="20" rx="10" fill="#ffffff" stroke="#fde68a" stroke-width="1"/>
+    <text x="509" y="239.5" font-size="10" font-weight="500" fill="#92400e" text-anchor="middle">输入转换</text>
+  </g>
+
+  <!-- GUI function cards -->
+  <rect x="554" y="124" width="208" height="56" rx="14" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <text x="658" y="156" font-size="12.5" font-weight="600" fill="#3730a3" text-anchor="middle">GUI 功能</text>
+  <rect x="554" y="208" width="208" height="56" rx="14" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <text x="658" y="240" font-size="12.5" font-weight="600" fill="#3730a3" text-anchor="middle">GUI 功能</text>
+  <rect x="554" y="292" width="208" height="56" rx="14" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <text x="658" y="324" font-size="12.5" font-weight="600" fill="#3730a3" text-anchor="middle">GUI 功能</text>
+
+  <!-- Summary banner -->
+  <rect x="30" y="384" width="732" height="48" rx="14" fill="#fffbeb" stroke="#fde68a" stroke-width="1.2"/>
+  <text x="396" y="413" font-size="11" font-weight="600" fill="#92400e" text-anchor="middle">人必须先把任务拆成工具支持的原子功能，再把输入转换成 GUI 要求的格式——这是向工具的妥协</text>
+</svg>

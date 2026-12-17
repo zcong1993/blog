@@ -1,0 +1,69 @@
+<svg viewBox="0 0 792 436" width="792" height="436" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    text { font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', system-ui, sans-serif; }
+  </style>
+  <rect x="0" y="0" width="792" height="436" fill="#ffffff"/>
+  <defs>
+    <filter id="card-shadow" x="-12%" y="-15%" width="124%" height="145%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.06"/>
+    </filter>
+    <marker id="dot" markerWidth="7" markerHeight="7" refX="3.5" refY="3.5" orient="auto" markerUnits="userSpaceOnUse">
+      <circle cx="3.5" cy="3.5" r="2.5" fill="#64748b"/>
+    </marker>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="3" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1,1.5 L9,5 L1,8.5 L3,5 z" fill="#64748b"/>
+    </marker>
+  </defs>
+
+  <text x="30" y="42" font-size="16" font-weight="700" fill="#0f172a" text-anchor="start">复杂任务处理：Agent Workers 的 Map-Reduce 编排</text>
+  <text x="30" y="61" font-size="11.5" fill="#64748b" text-anchor="start">批量任务经 mapper 拆分，多个 agent 并行处理后由 reducer 汇总输出</text>
+
+  <!-- Batch task -->
+  <rect x="30" y="186" width="96" height="64" rx="14" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <text x="78" y="222" font-size="12.5" font-weight="600" fill="#3730a3" text-anchor="middle">批量任务</text>
+
+  <!-- Mapper -->
+  <rect x="166" y="186" width="112" height="64" rx="14" fill="#f5f3ff" stroke="#ddd6fe" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <text x="222" y="211" font-size="12.5" font-weight="600" fill="#5b21b6" text-anchor="middle">AI</text>
+  <text x="222" y="228" font-size="10" fill="#64748b" text-anchor="middle">mapper</text>
+
+  <!-- Agent workers group -->
+  <rect x="318" y="100" width="192" height="230" rx="18" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="6,4"/>
+  <text x="332" y="122" font-size="11" font-weight="600" fill="#334155" text-anchor="start">agent workers</text>
+
+  <rect x="332" y="136" width="164" height="48" rx="14" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <text x="414" y="164" font-size="12" font-weight="600" fill="#3730a3" text-anchor="middle">agent</text>
+  <rect x="332" y="194" width="164" height="48" rx="14" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <text x="414" y="222" font-size="12" font-weight="600" fill="#3730a3" text-anchor="middle">agent</text>
+  <rect x="332" y="252" width="164" height="48" rx="14" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <text x="414" y="280" font-size="12" font-weight="600" fill="#3730a3" text-anchor="middle">agent</text>
+
+  <!-- Reducer -->
+  <rect x="550" y="186" width="120" height="64" rx="14" fill="#f5f3ff" stroke="#ddd6fe" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <text x="610" y="211" font-size="12.5" font-weight="600" fill="#5b21b6" text-anchor="middle">AI</text>
+  <text x="610" y="228" font-size="10" fill="#64748b" text-anchor="middle">reducer</text>
+
+  <!-- Output -->
+  <rect x="710" y="186" width="52" height="64" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <text x="736" y="222" font-size="12" font-weight="600" fill="#334155" text-anchor="middle">输出</text>
+
+  <!-- Batch -> mapper -->
+  <path d="M131,218 L155,218" fill="none" stroke="#64748b" stroke-width="1.8" marker-start="url(#dot)" marker-end="url(#arrow)"/>
+
+  <!-- Mapper -> agents (dashed fan-out) -->
+  <path d="M283,218 C 298,218 303,160 321,160" fill="none" stroke="#64748b" stroke-width="1.6" stroke-dasharray="4,4" marker-start="url(#dot)" marker-end="url(#arrow)"/>
+  <path d="M283,218 L321,218" fill="none" stroke="#64748b" stroke-width="1.6" stroke-dasharray="4,4" marker-start="url(#dot)" marker-end="url(#arrow)"/>
+  <path d="M283,218 C 298,218 303,276 321,276" fill="none" stroke="#64748b" stroke-width="1.6" stroke-dasharray="4,4" marker-start="url(#dot)" marker-end="url(#arrow)"/>
+
+  <!-- Agents -> reducer (dashed fan-in) -->
+  <path d="M501,160 C 518,160 524,200 539,200" fill="none" stroke="#64748b" stroke-width="1.6" stroke-dasharray="4,4" marker-start="url(#dot)" marker-end="url(#arrow)"/>
+  <path d="M501,218 L539,218" fill="none" stroke="#64748b" stroke-width="1.6" stroke-dasharray="4,4" marker-start="url(#dot)" marker-end="url(#arrow)"/>
+  <path d="M501,276 C 518,276 524,236 539,236" fill="none" stroke="#64748b" stroke-width="1.6" stroke-dasharray="4,4" marker-start="url(#dot)" marker-end="url(#arrow)"/>
+
+  <!-- Reducer -> output -->
+  <path d="M675,218 L699,218" fill="none" stroke="#64748b" stroke-width="1.8" marker-start="url(#dot)" marker-end="url(#arrow)"/>
+
+  <!-- Summary banner -->
+  <rect x="30" y="358" width="732" height="48" rx="14" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1.2"/>
+  <text x="396" y="387" font-size="11" font-weight="600" fill="#3730a3" text-anchor="middle">Map：mapper 拆分任务并分发给多个 agent 并行处理；Reduce：reducer 汇总结果并输出</text>
+</svg>

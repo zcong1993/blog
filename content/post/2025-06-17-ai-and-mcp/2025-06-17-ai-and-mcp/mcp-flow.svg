@@ -1,0 +1,64 @@
+<svg viewBox="0 0 792 436" width="792" height="436" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    text { font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', system-ui, sans-serif; }
+  </style>
+  <rect x="0" y="0" width="792" height="436" fill="#ffffff"/>
+  <defs>
+    <filter id="card-shadow" x="-12%" y="-15%" width="124%" height="145%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.06"/>
+    </filter>
+    <marker id="dot-indigo" markerWidth="7" markerHeight="7" refX="3.5" refY="3.5" orient="auto" markerUnits="userSpaceOnUse">
+      <circle cx="3.5" cy="3.5" r="2.5" fill="#4f46e5"/>
+    </marker>
+    <marker id="arrow-indigo" markerWidth="10" markerHeight="10" refX="3" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1,1.5 L9,5 L1,8.5 L3,5 z" fill="#4f46e5"/>
+    </marker>
+    <marker id="dot" markerWidth="7" markerHeight="7" refX="3.5" refY="3.5" orient="auto" markerUnits="userSpaceOnUse">
+      <circle cx="3.5" cy="3.5" r="2.5" fill="#64748b"/>
+    </marker>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="3" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1,1.5 L9,5 L1,8.5 L3,5 z" fill="#64748b"/>
+    </marker>
+  </defs>
+
+  <text x="30" y="42" font-size="16" font-weight="700" fill="#0f172a" text-anchor="start">MCP 如何工作：自然语言直达程序能力</text>
+  <text x="30" y="61" font-size="11.5" fill="#64748b" text-anchor="start">大模型把用户意图转换为 API 调用，MCP 串联模型、底层 API 与工具程序</text>
+
+  <!-- Role card -->
+  <rect x="30" y="186" width="84" height="64" rx="14" fill="#f5f3ff" stroke="#ddd6fe" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <text x="72" y="222" font-size="12.5" font-weight="600" fill="#5b21b6" text-anchor="middle">角色</text>
+
+  <!-- LLM (tall) -->
+  <rect x="190" y="124" width="132" height="206" rx="14" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <text x="256" y="222" font-size="13" font-weight="600" fill="#3730a3" text-anchor="middle">大模型</text>
+  <text x="256" y="242" font-size="10" fill="#64748b" text-anchor="middle">理解意图 · 生成调用</text>
+
+  <!-- API (tall) -->
+  <rect x="370" y="124" width="132" height="206" rx="14" fill="#fffbeb" stroke="#fde68a" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <text x="436" y="222" font-size="13" font-weight="600" fill="#92400e" text-anchor="middle">底层 API</text>
+  <text x="436" y="242" font-size="10" fill="#64748b" text-anchor="middle">程序能力的入口</text>
+
+  <!-- Tool program -->
+  <rect x="542" y="186" width="120" height="64" rx="14" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <text x="602" y="222" font-size="12.5" font-weight="600" fill="#065f46" text-anchor="middle">工具程序</text>
+
+  <!-- Output -->
+  <rect x="702" y="186" width="60" height="64" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <text x="732" y="222" font-size="12" font-weight="600" fill="#334155" text-anchor="middle">输出</text>
+
+  <!-- Role -> LLM -->
+  <path d="M119,218 L179,218" fill="none" stroke="#4f46e5" stroke-width="1.8" marker-start="url(#dot-indigo)" marker-end="url(#arrow-indigo)"/>
+  <g data-role="edge-label">
+    <rect x="126" y="208" width="46" height="20" rx="10" fill="#ffffff" stroke="#c7d2fe" stroke-width="1"/>
+    <text x="149" y="221.3" font-size="9.5" font-weight="500" fill="#3730a3" text-anchor="middle">自然语言</text>
+  </g>
+
+  <!-- LLM -> API -> tool -> output (dashed) -->
+  <path d="M327,218 L359,218" fill="none" stroke="#64748b" stroke-width="1.6" stroke-dasharray="4,4" marker-start="url(#dot)" marker-end="url(#arrow)"/>
+  <path d="M507,218 L531,218" fill="none" stroke="#64748b" stroke-width="1.6" stroke-dasharray="4,4" marker-start="url(#dot)" marker-end="url(#arrow)"/>
+  <path d="M667,218 L691,218" fill="none" stroke="#64748b" stroke-width="1.6" stroke-dasharray="4,4" marker-start="url(#dot)" marker-end="url(#arrow)"/>
+
+  <!-- Summary banner -->
+  <rect x="30" y="358" width="732" height="48" rx="14" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1.2"/>
+  <text x="396" y="387" font-size="11" font-weight="600" fill="#3730a3" text-anchor="middle">MCP 让用户通过自然语言调用现有程序 API：大模型负责理解与转换，工具程序负责严谨执行</text>
+</svg>

@@ -1,0 +1,130 @@
+<svg viewBox="0 0 792 570" width="792" height="570" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    text { font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', system-ui, sans-serif; }
+  </style>
+  <rect x="0" y="0" width="792" height="570" fill="#ffffff"/>
+  <defs>
+    <filter id="card-shadow" x="-12%" y="-15%" width="124%" height="145%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.06"/>
+    </filter>
+    <marker id="dot-violet" markerWidth="7" markerHeight="7" refX="3.5" refY="3.5" orient="auto" markerUnits="userSpaceOnUse">
+      <circle cx="3.5" cy="3.5" r="2.5" fill="#7c3aed"/>
+    </marker>
+    <marker id="arrow-violet" markerWidth="10" markerHeight="10" refX="3" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1,1.5 L9,5 L1,8.5 L3,5 z" fill="#7c3aed"/>
+    </marker>
+    <marker id="dot-amber" markerWidth="7" markerHeight="7" refX="3.5" refY="3.5" orient="auto" markerUnits="userSpaceOnUse">
+      <circle cx="3.5" cy="3.5" r="2.5" fill="#d97706"/>
+    </marker>
+    <marker id="arrow-amber" markerWidth="10" markerHeight="10" refX="3" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1,1.5 L9,5 L1,8.5 L3,5 z" fill="#d97706"/>
+    </marker>
+    <marker id="dot-indigo" markerWidth="7" markerHeight="7" refX="3.5" refY="3.5" orient="auto" markerUnits="userSpaceOnUse">
+      <circle cx="3.5" cy="3.5" r="2.5" fill="#4f46e5"/>
+    </marker>
+    <marker id="arrow-indigo" markerWidth="10" markerHeight="10" refX="3" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1,1.5 L9,5 L1,8.5 L3,5 z" fill="#4f46e5"/>
+    </marker>
+    <marker id="dot-emerald" markerWidth="7" markerHeight="7" refX="3.5" refY="3.5" orient="auto" markerUnits="userSpaceOnUse">
+      <circle cx="3.5" cy="3.5" r="2.5" fill="#059669"/>
+    </marker>
+    <marker id="arrow-emerald" markerWidth="10" markerHeight="10" refX="3" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1,1.5 L9,5 L1,8.5 L3,5 z" fill="#059669"/>
+    </marker>
+    <marker id="dot" markerWidth="7" markerHeight="7" refX="3.5" refY="3.5" orient="auto" markerUnits="userSpaceOnUse">
+      <circle cx="3.5" cy="3.5" r="2.5" fill="#64748b"/>
+    </marker>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="3" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1,1.5 L9,5 L1,8.5 L3,5 z" fill="#64748b"/>
+    </marker>
+  </defs>
+
+  <text x="30" y="42" font-size="16" font-weight="700" fill="#0f172a" text-anchor="start">MCP 如何工作：一次请求，多轮模型调用</text>
+  <text x="30" y="61" font-size="11.5" fill="#64748b" text-anchor="start">用户消息与 tool meta 合并发送给 LLM，tool 结果回灌模型后再生成回复</text>
+
+  <!-- Participant cards -->
+  <rect x="31" y="84" width="132" height="44" rx="14" fill="#f5f3ff" stroke="#ddd6fe" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <text x="97" y="110" font-size="12" font-weight="600" fill="#5b21b6" text-anchor="middle">用户 / 客户端</text>
+  <rect x="180" y="84" width="132" height="44" rx="14" fill="#fffbeb" stroke="#fde68a" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <text x="246" y="110" font-size="12" font-weight="600" fill="#92400e" text-anchor="middle">mcp client</text>
+  <rect x="329" y="84" width="132" height="44" rx="14" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <text x="395" y="110" font-size="12" font-weight="600" fill="#3730a3" text-anchor="middle">LLM</text>
+  <rect x="478" y="84" width="132" height="44" rx="14" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <text x="544" y="110" font-size="12" font-weight="600" fill="#065f46" text-anchor="middle">mcp server</text>
+  <rect x="627" y="84" width="132" height="44" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <text x="693" y="110" font-size="12" font-weight="600" fill="#334155" text-anchor="middle">现实数据源</text>
+
+  <!-- Lifelines -->
+  <path d="M97,128 L97,472" fill="none" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="4,4"/>
+  <path d="M246,128 L246,472" fill="none" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="4,4"/>
+  <path d="M395,128 L395,472" fill="none" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="4,4"/>
+  <path d="M544,128 L544,472" fill="none" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="4,4"/>
+  <path d="M693,128 L693,472" fill="none" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="4,4"/>
+
+  <!-- 1. user -> mcp client -->
+  <path d="M102,156 L235,156" fill="none" stroke="#7c3aed" stroke-width="1.8" marker-start="url(#dot-violet)" marker-end="url(#arrow-violet)"/>
+  <g data-role="edge-label">
+    <rect x="144" y="146" width="50" height="20" rx="10" fill="#ffffff" stroke="#ddd6fe" stroke-width="1"/>
+    <text x="169" y="159.5" font-size="10" font-weight="500" fill="#5b21b6" text-anchor="middle">用户消息</text>
+  </g>
+
+  <!-- 2. mcp client -> LLM -->
+  <path d="M251,190 L384,190" fill="none" stroke="#d97706" stroke-width="1.8" marker-start="url(#dot-amber)" marker-end="url(#arrow-amber)"/>
+  <g data-role="edge-label">
+    <rect x="260.5" y="180" width="114" height="20" rx="10" fill="#ffffff" stroke="#fde68a" stroke-width="1"/>
+    <text x="317.5" y="193.5" font-size="10" font-weight="500" fill="#92400e" text-anchor="middle">用户消息 + tool meta</text>
+  </g>
+
+  <!-- 3. LLM -> mcp client -->
+  <path d="M390,224 L257,224" fill="none" stroke="#4f46e5" stroke-width="1.8" marker-start="url(#dot-indigo)" marker-end="url(#arrow-indigo)"/>
+  <g data-role="edge-label">
+    <rect x="270.5" y="214" width="106" height="20" rx="10" fill="#ffffff" stroke="#c7d2fe" stroke-width="1"/>
+    <text x="323.5" y="227.5" font-size="10" font-weight="500" fill="#3730a3" text-anchor="middle">resp with tool call</text>
+  </g>
+
+  <!-- 4. mcp client -> mcp server -->
+  <path d="M251,258 L533,258" fill="none" stroke="#d97706" stroke-width="1.8" marker-start="url(#dot-amber)" marker-end="url(#arrow-amber)"/>
+  <g data-role="edge-label">
+    <rect x="300" y="248" width="60" height="20" rx="10" fill="#ffffff" stroke="#fde68a" stroke-width="1"/>
+    <text x="330" y="261.5" font-size="10" font-weight="500" fill="#92400e" text-anchor="middle">tool call</text>
+  </g>
+
+  <!-- 5. mcp server -> datasource -->
+  <path d="M549,292 L682,292" fill="none" stroke="#059669" stroke-width="1.8" marker-start="url(#dot-emerald)" marker-end="url(#arrow-emerald)"/>
+  <g data-role="edge-label">
+    <rect x="582.5" y="282" width="65" height="20" rx="10" fill="#ffffff" stroke="#a7f3d0" stroke-width="1"/>
+    <text x="615" y="295.5" font-size="10" font-weight="500" fill="#065f46" text-anchor="middle">访问 / 读写</text>
+  </g>
+
+  <!-- 6. datasource -> mcp server -->
+  <path d="M688,326 L555,326" fill="none" stroke="#64748b" stroke-width="1.8" marker-start="url(#dot)" marker-end="url(#arrow)"/>
+  <g data-role="edge-label">
+    <rect x="595.5" y="316" width="52" height="20" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+    <text x="621.5" y="329.5" font-size="10" font-weight="500" fill="#334155" text-anchor="middle">返回结果</text>
+  </g>
+
+  <!-- 7. mcp server -> mcp client -->
+  <path d="M539,360 L257,360" fill="none" stroke="#64748b" stroke-width="1.8" marker-start="url(#dot)" marker-end="url(#arrow)"/>
+  <g data-role="edge-label">
+    <rect x="365" y="350" width="70" height="20" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+    <text x="400" y="363.5" font-size="10" font-weight="500" fill="#334155" text-anchor="middle">tool result</text>
+  </g>
+
+  <!-- 8. mcp client -> LLM -->
+  <path d="M251,394 L384,394" fill="none" stroke="#d97706" stroke-width="1.8" marker-start="url(#dot-amber)" marker-end="url(#arrow-amber)"/>
+  <g data-role="edge-label">
+    <rect x="260.5" y="384" width="114" height="20" rx="10" fill="#ffffff" stroke="#fde68a" stroke-width="1"/>
+    <text x="317.5" y="397.5" font-size="10" font-weight="500" fill="#92400e" text-anchor="middle">用户消息 + tool resp</text>
+  </g>
+
+  <!-- 9. LLM -> user -->
+  <path d="M390,428 L108,428" fill="none" stroke="#4f46e5" stroke-width="1.8" marker-start="url(#dot-indigo)" marker-end="url(#arrow-indigo)"/>
+  <g data-role="edge-label">
+    <rect x="218" y="418" width="64" height="20" rx="10" fill="#ffffff" stroke="#c7d2fe" stroke-width="1"/>
+    <text x="250" y="431.5" font-size="10" font-weight="500" fill="#3730a3" text-anchor="middle">LLMs reply</text>
+  </g>
+
+  <!-- Summary banner -->
+  <rect x="30" y="496" width="732" height="44" rx="14" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1.2"/>
+  <text x="396" y="522" font-size="11" font-weight="600" fill="#3730a3" text-anchor="middle">MCP 把一次用户请求拆成多轮模型调用：tool meta 与 tool result 都会作为上下文回灌 LLM</text>
+</svg>
